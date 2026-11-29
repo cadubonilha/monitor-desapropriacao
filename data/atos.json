@@ -1,5 +1,89 @@
 [
   {
+    "id": "7ad4f8966ffd3ee5",
+    "data_publicacao": "2026-11-27",
+    "esfera": "Municipal",
+    "uf": "GO",
+    "municipio": "Goiânia",
+    "orgao_emissor": "Prefeitura Municipal de Goiânia",
+    "numero_ato": "966",
+    "resumo_contexto": "… 74884-900 e e-mail: procuradoriappi@goiania.go.gov.br, doravante denominado PERMITENTE, e o GRUPO ESPÍRITA FRATERNIDADE, pessoa jurídica de direito privado, declarada de utilidade pública pela Lei nº 10.562, de 18 de novembro de 2020, inscrita no CNPJ sob o nº 17.309.772/0001-02, com sede na Avenida Senhor do Bonfim, Quadra 37, Lote 11, Jardim Vitória II, nesta Capital, neste ato representada por seu Diretor Presidente, Sr. JOÃO BATISTA NETO, brasileiro, odontólogo, inscrito no CPF/MF sob o …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/5208707/2026-11-27/428e39cece46fb1274c9c0e143977dbe22f1d3d6.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Equipamento público"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 5,
+    "confianca": "media",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/5208707/2026-11-27/428e39cece46fb1274c9c0e143977dbe22f1d3d6.txt",
+    "edicao": "8912",
+    "coletado_em": "2026-11-29T00:56:58-03:00"
+  },
+  {
+    "id": "ced6e4f089180629",
+    "data_publicacao": "2026-11-27",
+    "esfera": "Municipal",
+    "uf": "GO",
+    "municipio": "Goiânia",
+    "orgao_emissor": "Prefeitura Municipal de Goiânia",
+    "numero_ato": "222",
+    "resumo_contexto": "DECRETO Nº 222, DE 2026 Declara de utilidade pública, para fins de instituição de servidão administrativa, áreas particulares situadas nas regiões Oeste e Sudoeste do Município de Goiânia, Estado de Goiás, em favor da Saneamento de Goiás S/A - Saneago. O PREFEITO DE GOIÂNIA, no uso das atribuições que lhe confere o art. 115, incisos II, IV e XII, da Lei Orgânica do Município de Goiânia, tendo em vista o disposto nos arts. 2º, 3º, 5º, alíneas “d” e “h”, 15 e 40, do Decreto-Lei federal nº 3.365, …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/5208707/2026-11-27/428e39cece46fb1274c9c0e143977dbe22f1d3d6.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "servidao",
+      "urgencia",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Saneamento"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 9,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/5208707/2026-11-27/428e39cece46fb1274c9c0e143977dbe22f1d3d6.txt",
+    "edicao": "8912",
+    "coletado_em": "2026-11-29T00:56:58-03:00"
+  },
+  {
+    "id": "acf3297b0cf7bfb1",
+    "data_publicacao": "2026-11-27",
+    "esfera": "Municipal",
+    "uf": "GO",
+    "municipio": "Goiânia",
+    "orgao_emissor": "Prefeitura Municipal de Goiânia",
+    "numero_ato": "215",
+    "resumo_contexto": "DECRETO Nº 215, DE 2026 Declara de utilidade pública, para fins de instituição de servidão administrativa, as áreas particulares destinadas à implantação do Interceptor Cavalo Morto e de redes coletoras de esgoto integrantes do Sistema de Esgotamento Sanitário Taquaral, no Município de Goiânia, Estado de Goiás, em favor da Saneamento de Goiás S.A - Saneago. O PREFEITO DE GOIÂNIA, no uso das atribuições que lhe confere o art. 115, incisos II, IV e XII, da Lei Orgânica do Município de Goiânia, …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/5208707/2026-11-27/428e39cece46fb1274c9c0e143977dbe22f1d3d6.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "servidao",
+      "urgencia",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Saneamento"
+    ],
+    "matriculas": [],
+    "areas": [
+      "8.107,38 m²"
+    ],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/5208707/2026-11-27/428e39cece46fb1274c9c0e143977dbe22f1d3d6.txt",
+    "edicao": "8912",
+    "coletado_em": "2026-11-29T00:56:58-03:00"
+  },
+  {
     "id": "ad22ecdf03adff1c",
     "data_publicacao": "2026-11-26",
     "esfera": "Municipal",
@@ -57,6 +141,35 @@
     "url_texto": "https://data.queridodiario.ok.org.br/2931905/2026-11-26/287336582873e802b951ea23058454a14542a1bc.txt",
     "edicao": "3.972",
     "coletado_em": "2026-11-27T02:23:53-03:00"
+  },
+  {
+    "id": "2d58b1d299b359de",
+    "data_publicacao": "2026-11-26",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Jundiaí",
+    "orgao_emissor": "Prefeitura Municipal de Jundiaí",
+    "numero_ato": "36.929",
+    "resumo_contexto": "… 1941, e face ao que consta do Processo Eletrônico SEI nº PMJ.0003642/2026, -------------------------------------------------------------------- Art. 1º Fica declarado de utilidade pública, para fins de desapropriação, por via administrativa ou judicial, o imóvel objeto da matrícula nº 23.303 do 2º Oficial de Registro de Imóveis de Jundiaí, localizado na Rua São Pedro, nº 91, Vila Joana, neste Município, de propriedade de NIVALDO BRIZIDO e sua mulher, EDNA BALDAN BRIZIDO, necessário à …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3525904/2026-11-26/ab12db0b0306109bd60091fc5e23fb0de3997893.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Viário/Rodovia"
+    ],
+    "matriculas": [
+      "23.303"
+    ],
+    "areas": [],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3525904/2026-11-26/ab12db0b0306109bd60091fc5e23fb0de3997893.txt",
+    "edicao": "5914",
+    "coletado_em": "2026-11-29T00:57:01-03:00"
   },
   {
     "id": "6ed50425fbc62808",
