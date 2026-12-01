@@ -1,5 +1,96 @@
 [
   {
+    "id": "2ff0c37d17f952e3",
+    "data_publicacao": "2026-11-30",
+    "esfera": "Municipal",
+    "uf": "MS",
+    "municipio": "Campo Grande",
+    "orgao_emissor": "Prefeitura Municipal de Campo Grande",
+    "numero_ato": "16.827",
+    "resumo_contexto": "… com o art. 67, inciso XX, da Lei Orgânica do Município, de 4 de abril de 1990, DECRETA: Art. 1º Fica revogado o Decreto n. 16.633, de 21 de maio de 2026, que declara de utilidade pública para fins de desapropriação imóveis localizados nas adjacências do Bairro São Conrado, neste Município. Art. 2° Este Decreto entra em vigor na data de sua publicação. CAMPO GRANDE-MS, 27 DE NOVEMBRO DE 2026. ADRIANE BARBOSA NOGUEIRA LOPES Prefeita Municipal DECRETO n. 16.828, DE 27 DE NOVEMBRO DE 2026. …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/5002704/2026-11-30/1a2ca30fe229e39c0296804e5456e078ea0c6ffb.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "revogacao",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [],
+    "areas": [
+      "96 ha",
+      "1.895 m²"
+    ],
+    "score": 9,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/5002704/2026-11-30/1a2ca30fe229e39c0296804e5456e078ea0c6ffb.txt",
+    "edicao": "8550",
+    "coletado_em": "2026-12-01T09:17:29-03:00"
+  },
+  {
+    "id": "e53e2228486b4732",
+    "data_publicacao": "2026-11-30",
+    "esfera": "Municipal",
+    "uf": "MS",
+    "municipio": "Campo Grande",
+    "orgao_emissor": "Prefeitura Municipal de Campo Grande",
+    "numero_ato": "16.828",
+    "resumo_contexto": "DECRETO n. 16.828, DE 27 DE NOVEMBRO DE 2026. Declara de Utilidade Pública para fins de Desapropriação, imóveis localizados nas adjacências do Bairro São Conrado, neste Município. ADRIANE BARBOSA NOGUEIRA LOPES, Prefeita Municipal de Campo Grande, Capital do Estado de Mato Grosso do Sul, no uso das atribuições que lhe confere o art. 8°, inciso VIII, combinado com o art. 67, inciso XX, da Lei Orgânica do Município, de 4 de abril de 1990, DECRETA: Art. 1º Ficam declaradas de utilidade pública …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/5002704/2026-11-30/1a2ca30fe229e39c0296804e5456e078ea0c6ffb.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Lazer/Ambiental"
+    ],
+    "matriculas": [],
+    "areas": [
+      "96 ha",
+      "1.895 m²",
+      "14 ha",
+      "9.331 m²"
+    ],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/5002704/2026-11-30/1a2ca30fe229e39c0296804e5456e078ea0c6ffb.txt",
+    "edicao": "8550",
+    "coletado_em": "2026-12-01T09:17:29-03:00"
+  },
+  {
+    "id": "0de3e15a9df907b1",
+    "data_publicacao": "2026-11-30",
+    "esfera": "Municipal",
+    "uf": "MG",
+    "municipio": "Januária",
+    "orgao_emissor": "Prefeitura Municipal de Januária",
+    "numero_ato": "5.791",
+    "resumo_contexto": "… JANUÁRIA, do Estado de Minas Gerais, no uso de suas atribuições legais e conforme o que dispõe o art igo 6º do Decreto Lei nº 3.365/41. DECRETA: Art. 1º Ficam declarados de utilidade pública, para fins de desapropriação de pleno domínio e constituição de servidão, mediante acordo ou judicialmente, terrenos situados no Município de Januária, conforme abaixo descritos: 1 - Áreas de Pleno Domínio: A ) Á r e a d e t e r r e n o p a r a implantação POCO - C01 da Companhia de Saneamento de Minas …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3135209/2026-11-30/9c1a5461661ed84c5dc048713695b33249035124.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Saneamento"
+    ],
+    "matriculas": [],
+    "areas": [
+      "125,00 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3135209/2026-11-30/9c1a5461661ed84c5dc048713695b33249035124.txt",
+    "edicao": "880",
+    "coletado_em": "2026-12-01T09:17:29-03:00"
+  },
+  {
     "id": "7ad4f8966ffd3ee5",
     "data_publicacao": "2026-11-27",
     "esfera": "Municipal",
