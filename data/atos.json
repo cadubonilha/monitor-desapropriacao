@@ -18,8 +18,8 @@
     "finalidades": [],
     "matriculas": [],
     "areas": [
-      "96 ha",
-      "1.895 m²"
+      "1.895 m²",
+      "96 ha"
     ],
     "score": 9,
     "confianca": "alta",
@@ -48,10 +48,10 @@
     ],
     "matriculas": [],
     "areas": [
-      "96 ha",
       "1.895 m²",
       "14 ha",
-      "9.331 m²"
+      "9.331 m²",
+      "96 ha"
     ],
     "score": 10,
     "confianca": "alta",
@@ -89,6 +89,37 @@
     "url_texto": "https://data.queridodiario.ok.org.br/3135209/2026-11-30/9c1a5461661ed84c5dc048713695b33249035124.txt",
     "edicao": "880",
     "coletado_em": "2026-12-01T09:17:29-03:00"
+  },
+  {
+    "id": "017f2e87c55b97b0",
+    "data_publicacao": "2026-11-30",
+    "esfera": "Municipal",
+    "uf": "PR",
+    "municipio": "Londrina",
+    "orgao_emissor": "Prefeitura Municipal de Londrina",
+    "numero_ato": "1399",
+    "resumo_contexto": "DECRETO Nº 1399 DE 17 DE NOVEMBRO DE 2026 SÚMULA: Declara de utilidade pública área de terras para fins de servidão de passagem, destinada às obras de drenagem urbana - Chácaras Lindoia - Gleba Lindoia. O PREFEITO DO MUNICÍPIO DE LONDRINA, ESTADO DO PARANÁ, no exercício de suas atribuições legais, em conformidade com o disposto nos artigos 2º, 5º, alíneas \"h\" e \"i\" e 6º do Decreto-Lei nº 3.365 de 1941 e considerando os processos SEI 19.021.125323/2026-32, 19.021.143690/2026-18 e …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/4113700/2026-11-30/2fa0371bf2b4676111844e354d32eda6d36987cd.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Drenagem/Hídrico",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [
+      "1.146,10 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/4113700/2026-11-30/2fa0371bf2b4676111844e354d32eda6d36987cd.txt",
+    "edicao": "5929",
+    "coletado_em": "2026-12-02T04:04:25-03:00"
   },
   {
     "id": "7ad4f8966ffd3ee5",

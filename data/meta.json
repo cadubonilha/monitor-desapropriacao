@@ -1,36 +1,36 @@
 {
   "fontes": {
     "querido_diario": {
-      "executado_em": "2026-12-01T09:17:33-03:00",
-      "periodo": "2026-11-27 a 2026-12-01",
+      "executado_em": "2026-12-02T04:04:28-03:00",
+      "periodo": "2026-11-28 a 2026-12-02",
       "modo": "indexacao",
       "consultas_ok": 5,
       "consultas_total": 5,
       "diarios_candidatos": 12,
       "textos_integrais_baixados": 12,
-      "atos_extraidos": 14,
-      "novos": 3,
-      "atualizados": 1,
+      "atos_extraidos": 7,
+      "novos": 1,
+      "atualizados": 2,
       "erros": [],
       "base_api": "https://api.queridodiario.org.br"
     },
     "dou": {
-      "executado_em": "2026-12-01T09:20:08-03:00",
-      "periodo": "2026-11-29 a 2026-12-01",
+      "executado_em": "2026-12-02T04:04:32-03:00",
+      "periodo": "2026-11-30 a 2026-12-02",
       "modo": "leitura",
       "materias_analisadas": 0,
       "atos_extraidos": 0,
       "novos": 0,
       "atualizados": 0,
       "erros": [
-        "leitura 2026-11-29 do1: 502 Server Error: Bad Gateway for url: https://www.in.gov.br/leiturajornal?data=29-11-2026&secao=do1",
-        "leitura 2026-11-30 do1: 502 Server Error: Bad Gateway for url: https://www.in.gov.br/leiturajornal?data=30-11-2026&secao=do1",
-        "leitura 2026-12-01 do1: 502 Server Error: Bad Gateway for url: https://www.in.gov.br/leiturajornal?data=01-12-2026&secao=do1"
+        "leitura 2026-11-30 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
+        "leitura 2026-12-01 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
+        "leitura 2026-12-02 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)"
       ]
     },
     "dioe_pr": {
-      "executado_em": "2026-12-01T09:20:14-03:00",
-      "periodo": "2026-11-27 a 2026-12-01",
+      "executado_em": "2026-12-02T04:04:38-03:00",
+      "periodo": "2026-11-28 a 2026-12-02",
       "consultas_ok": 4,
       "consultas_total": 4,
       "paginas_analisadas": 0,
@@ -40,8 +40,8 @@
       "erros": []
     },
     "google_news_rss": {
-      "executado_em": "2026-12-01T09:21:33-03:00",
-      "periodo": "2026-11-28 a 2026-12-01",
+      "executado_em": "2026-12-02T04:05:58-03:00",
+      "periodo": "2026-11-29 a 2026-12-02",
       "ufs_consultadas": 27,
       "consultas_ok": 27,
       "atos_extraidos": 0,
@@ -50,6 +50,6 @@
       "erros": []
     }
   },
-  "ultima_execucao": "2026-12-01T09:21:33-03:00",
-  "total_atos": 354
+  "ultima_execucao": "2026-12-02T04:05:58-03:00",
+  "total_atos": 355
 }
