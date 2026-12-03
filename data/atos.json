@@ -1,5 +1,29 @@
 [
   {
+    "id": "30c4253944f607d7",
+    "data_publicacao": "2026-12-02",
+    "esfera": "Municipal",
+    "uf": "CE",
+    "municipio": "Horizonte",
+    "orgao_emissor": "Prefeitura Municipal de Horizonte",
+    "numero_ato": "926",
+    "resumo_contexto": "… e seis centavos). | FORMA DE PAGAMENTO: parcela única, mediante transferência bancária, observadas as condições previstas no ajuste. | LEGISLAÇÃO APLICÁVEL: Decreto-Lei nº 3.365/1941, Lei nº 6.766/1979, art. 5º, XXIV, da Constituição Federal, e Decreto nº 926, de 24 de agosto de 2026. | DATA DE ASSINATURA: 29 de setembro de 2026. | ASSINAM: pelo Município de Horizonte, Manoel Gomes de Farias Neto, Prefeito Municipal; e, pela expropriada, Rejani dos Santos Lima Nepomuceno Gouveia. DIÁRIO …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2305233/2026-12-02/7408783d01c74e35c4a207e7f70b6ce08cacb786.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [],
+    "finalidades": [],
+    "matriculas": [],
+    "areas": [
+      "62,15 m²"
+    ],
+    "score": 8,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2305233/2026-12-02/7408783d01c74e35c4a207e7f70b6ce08cacb786.txt",
+    "edicao": "820",
+    "coletado_em": "2026-12-03T08:46:41-03:00"
+  },
+  {
     "id": "2ff0c37d17f952e3",
     "data_publicacao": "2026-11-30",
     "esfera": "Municipal",
@@ -1651,6 +1675,93 @@
     "url_texto": null,
     "edicao": "215",
     "coletado_em": "2026-11-16T16:53:29-03:00"
+  },
+  {
+    "id": "ae1c26903628c7a7",
+    "data_publicacao": "2026-11-16",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Bragança Paulista",
+    "orgao_emissor": "Prefeitura Municipal de Bragança Paulista",
+    "numero_ato": "5.085",
+    "resumo_contexto": "DECRETO Nº 5.085 DE 16 DE NOVEMBRO DE 2026. Declara de Utilidade Pública, para fins de desapropriação, o imóvel que especifica, objetivando o atendimento ao Programa PróIndústria e Pró-Emprego, e dá outras providências. O Senhor EDMIR CHEDID, Prefeito do Município de Bragança Paulista, usando das atribuições que lhe são conferidas pelo artigo 72, inciso VIII, da Lei Orgânica do Município, nos termos do Decreto-Lei Federal nº 3.365 de 21 de junho de 1941 e suas alterações, e considerando o …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3507605/2026-11-16/d53ab0bc1aa8329bc9b100bf2e8f0bbbbaf12ddb.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [],
+    "areas": [
+      "23.443,23 m²"
+    ],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3507605/2026-11-16/d53ab0bc1aa8329bc9b100bf2e8f0bbbbaf12ddb.txt",
+    "edicao": "2393",
+    "coletado_em": "2026-12-03T08:46:45-03:00"
+  },
+  {
+    "id": "429b5a314f140838",
+    "data_publicacao": "2026-11-16",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Bragança Paulista",
+    "orgao_emissor": "Prefeitura Municipal de Bragança Paulista",
+    "numero_ato": "5.086",
+    "resumo_contexto": "DECRETO Nº 5.086 DE 16 DE NOVEMBRO DE 2026. Declara de Utilidade Pública, para fins de desapropriação, o imóvel que especifica, objetivando o atendimento ao Programa PróIndústria e Pró-Emprego, e dá outras providências. O Senhor EDMIR CHEDID, Prefeito do Município de Bragança Paulista, usando das atribuições que lhe são conferidas pelo artigo 72, inciso VIII, da Lei Orgânica do Município, nos termos do Decreto-Lei Federal nº 3.365 de 21 de junho de 1941 e suas alterações, e considerando o …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3507605/2026-11-16/d53ab0bc1aa8329bc9b100bf2e8f0bbbbaf12ddb.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [
+      "654"
+    ],
+    "areas": [
+      "5.520,52 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3507605/2026-11-16/d53ab0bc1aa8329bc9b100bf2e8f0bbbbaf12ddb.txt",
+    "edicao": "2393",
+    "coletado_em": "2026-12-03T08:46:45-03:00"
+  },
+  {
+    "id": "39e6ac20dea837e0",
+    "data_publicacao": "2026-11-16",
+    "esfera": "Municipal",
+    "uf": "PR",
+    "municipio": "São Mateus do Sul",
+    "orgao_emissor": "Prefeitura Municipal de São Mateus do Sul",
+    "numero_ato": "588/2026",
+    "resumo_contexto": "… que, por intermédio do Decreto Municipal nº 480, de 26 de junho de 2026, publicado na Edição Eletrônica nº 3883 do Diário Oficial do Município, foram declarados de utilidade pública, para fins de desapropriação amigável ou judicial, os imóveis urbanos registrados sob as matrículas nº 6.909 e nº 8.859 do Cartório de Registro de Imóveis da Comarca de São Mateus do Sul, com área superficial de 468,00 m² e 400,00 m², respectivamente, pertencentes originariamente ao falecido Orlei Dimas …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/4125605/2026-11-16/d0dd2d2190ee32c19121635d125c1b3dcb32dc31.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Equipamento público"
+    ],
+    "matriculas": [
+      "6.909"
+    ],
+    "areas": [
+      "468,00 m²",
+      "400,00 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/4125605/2026-11-16/d0dd2d2190ee32c19121635d125c1b3dcb32dc31.txt",
+    "edicao": "3980",
+    "coletado_em": "2026-12-03T08:46:38-03:00"
   },
   {
     "id": "c6ded9d1206bf6b1",
