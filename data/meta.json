@@ -1,21 +1,23 @@
 {
   "fontes": {
     "querido_diario": {
-      "executado_em": "2026-12-04T08:41:36-03:00",
+      "executado_em": "2026-12-04T15:12:40-03:00",
       "periodo": "2026-11-30 a 2026-12-04",
       "modo": "indexacao",
-      "consultas_ok": 5,
+      "consultas_ok": 4,
       "consultas_total": 5,
       "diarios_candidatos": 23,
       "textos_integrais_baixados": 23,
       "atos_extraidos": 10,
-      "novos": 2,
+      "novos": 0,
       "atualizados": 0,
-      "erros": [],
+      "erros": [
+        "consulta falhou: (\"utilidade pública\" | \"utilidade publica\") + (desapropria* | expropria*) (offset 0)"
+      ],
       "base_api": "https://api.queridodiario.org.br"
     },
     "dou": {
-      "executado_em": "2026-12-04T08:45:41-03:00",
+      "executado_em": "2026-12-04T15:15:16-03:00",
       "periodo": "2026-12-02 a 2026-12-04",
       "modo": "leitura",
       "materias_analisadas": 0,
@@ -29,7 +31,7 @@
       ]
     },
     "dioe_pr": {
-      "executado_em": "2026-12-04T08:45:46-03:00",
+      "executado_em": "2026-12-04T15:15:21-03:00",
       "periodo": "2026-11-30 a 2026-12-04",
       "consultas_ok": 4,
       "consultas_total": 4,
@@ -40,7 +42,7 @@
       "erros": []
     },
     "google_news_rss": {
-      "executado_em": "2026-12-04T08:47:05-03:00",
+      "executado_em": "2026-12-04T15:16:40-03:00",
       "periodo": "2026-12-01 a 2026-12-04",
       "ufs_consultadas": 27,
       "consultas_ok": 27,
@@ -50,6 +52,6 @@
       "erros": []
     }
   },
-  "ultima_execucao": "2026-12-04T08:47:05-03:00",
+  "ultima_execucao": "2026-12-04T15:16:40-03:00",
   "total_atos": 361
 }
