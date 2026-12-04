@@ -1,5 +1,71 @@
 [
   {
+    "id": "ec679f1999cc41b2",
+    "data_publicacao": "2026-12-03",
+    "esfera": "Municipal",
+    "uf": "MG",
+    "municipio": "Contagem",
+    "orgao_emissor": "Prefeitura Municipal de Contagem",
+    "numero_ato": "2.138",
+    "resumo_contexto": "DECRETO Nº 2.138, DE 03 DE DEZEMBRO DE 2026. Declara de utilidade pública, para fins de constituição de servidão, faixas de terrenos que menciona, para a implantação do sistema de esgotamento sanitário pela Companhia de Saneamento de Minas Gerais – COPASA. O PREFEITO DO MUNICÍPIO DE CONTAGEM, no exercício da atribuição legal que lhe confere o inciso VII do art. 92 da Lei Orgânica do Município e, em especial, o art. 6º do Decreto-Lei Federal nº 3.365, de 21 de junho de 1941, e o decreto nº 845, …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3118601/2026-12-03/576916ebcafd82f43e084ed6b0d2b82dd9f7ce81.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Saneamento"
+    ],
+    "matriculas": [
+      "56.267"
+    ],
+    "areas": [
+      "319,00 m²"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3118601/2026-12-03/576916ebcafd82f43e084ed6b0d2b82dd9f7ce81.txt",
+    "edicao": "6424",
+    "coletado_em": "2026-12-04T08:41:31-03:00"
+  },
+  {
+    "id": "c39f0e88e88d9e7c",
+    "data_publicacao": "2026-12-03",
+    "esfera": "Municipal",
+    "uf": "MG",
+    "municipio": "Contagem",
+    "orgao_emissor": "Prefeitura Municipal de Contagem",
+    "numero_ato": "2.139",
+    "resumo_contexto": "DECRETO Nº 2.139, DE 03 DE DEZEMBRO DE 2026. Declara de utilidade pública, para fins de constituição de servidão, faixas de terrenos que menciona, para a implantação do sistema de esgotamento sanitário pela Companhia de Saneamento de Minas Gerais – COPASA. O PREFEITO DO MUNICÍPIO DE CONTAGEM, no exercício da atribuição legal que lhe confere o inciso VII do art. 92 da Lei Orgânica do Município e, em especial, o art. 6º do Decreto-Lei Federal nº 3.365, de 21 de junho de 1941, e o decreto nº 845, …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3118601/2026-12-03/576916ebcafd82f43e084ed6b0d2b82dd9f7ce81.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Saneamento"
+    ],
+    "matriculas": [
+      "17.122"
+    ],
+    "areas": [
+      "14,02 m²"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3118601/2026-12-03/576916ebcafd82f43e084ed6b0d2b82dd9f7ce81.txt",
+    "edicao": "6424",
+    "coletado_em": "2026-12-04T08:41:31-03:00"
+  },
+  {
     "id": "30c4253944f607d7",
     "data_publicacao": "2026-12-02",
     "esfera": "Municipal",
