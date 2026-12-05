@@ -1,5 +1,30 @@
 [
   {
+    "id": "9e27af1252bab15d",
+    "data_publicacao": "2026-12-03",
+    "esfera": "Municipal",
+    "uf": "PR",
+    "municipio": null,
+    "orgao_emissor": "Prefeitura Municipal de Nova Esperança/PR",
+    "numero_ato": "6.790",
+    "resumo_contexto": "DECRETO Nº 6.790, DE 3 DE DEZEMBRO DE 2026 Declara de utilidade pública, para fins de desapropriação, áreas de terras desti - Prefeitura Municipal de Nova Esperança/PR. DECRETO Nº 6.790, DE 3 DE DEZEMBRO DE 2026 Declara de utilidade pública, para fins de desapropriação, áreas de terras desti Prefeitura Municipal de Nova Esperança/PR",
+    "url_fonte": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNTRaOXBLS3dsc0NUbWdSRzhJc3I0NHZsTG5zR3FwRGE5NWdBZE11NFluYThUYUtZVnp1UW9CMEhLU2xFYzJMSnpEUWRSdmZXdkdmS05Cd1cyMzBtRVZNODJES19Wemp6TVozeW5qY29VcWlBQ1RWYS1mcGtDZDNUZ3BuQThuamFGWm1r?oc=5",
+    "tipo_ato": "Notícia oficial",
+    "tags": [
+      "fonte_secundaria",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [],
+    "areas": [],
+    "score": 5,
+    "confianca": "media",
+    "fonte": "google_news_rss",
+    "url_texto": null,
+    "edicao": null,
+    "coletado_em": "2026-12-05T01:46:02-03:00"
+  },
+  {
     "id": "ec679f1999cc41b2",
     "data_publicacao": "2026-12-03",
     "esfera": "Municipal",

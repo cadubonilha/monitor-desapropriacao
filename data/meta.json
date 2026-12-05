@@ -1,38 +1,36 @@
 {
   "fontes": {
     "querido_diario": {
-      "executado_em": "2026-12-04T15:12:40-03:00",
-      "periodo": "2026-11-30 a 2026-12-04",
+      "executado_em": "2026-12-05T01:44:58-03:00",
+      "periodo": "2026-12-01 a 2026-12-05",
       "modo": "indexacao",
-      "consultas_ok": 4,
+      "consultas_ok": 5,
       "consultas_total": 5,
-      "diarios_candidatos": 23,
-      "textos_integrais_baixados": 23,
+      "diarios_candidatos": 26,
+      "textos_integrais_baixados": 26,
       "atos_extraidos": 10,
       "novos": 0,
       "atualizados": 0,
-      "erros": [
-        "consulta falhou: (\"utilidade pública\" | \"utilidade publica\") + (desapropria* | expropria*) (offset 0)"
-      ],
+      "erros": [],
       "base_api": "https://api.queridodiario.org.br"
     },
     "dou": {
-      "executado_em": "2026-12-04T15:15:16-03:00",
-      "periodo": "2026-12-02 a 2026-12-04",
+      "executado_em": "2026-12-05T01:45:03-03:00",
+      "periodo": "2026-12-03 a 2026-12-05",
       "modo": "leitura",
       "materias_analisadas": 0,
       "atos_extraidos": 0,
       "novos": 0,
       "atualizados": 0,
       "erros": [
-        "leitura 2026-12-02 do1: 502 Server Error: Bad Gateway for url: https://www.in.gov.br/leiturajornal?data=02-12-2026&secao=do1",
-        "leitura 2026-12-03 do1: 502 Server Error: Bad Gateway for url: https://www.in.gov.br/leiturajornal?data=03-12-2026&secao=do1",
-        "leitura 2026-12-04 do1: 502 Server Error: Bad Gateway for url: https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1"
+        "leitura 2026-12-03 do1: 404 Client Error: Not Found for url: https://www.in.gov.br/leiturajornal?data=03-12-2026&secao=do1",
+        "leitura 2026-12-04 do1: 404 Client Error: Not Found for url: https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1",
+        "leitura 2026-12-05 do1: 404 Client Error: Not Found for url: https://www.in.gov.br/leiturajornal?data=05-12-2026&secao=do1"
       ]
     },
     "dioe_pr": {
-      "executado_em": "2026-12-04T15:15:21-03:00",
-      "periodo": "2026-11-30 a 2026-12-04",
+      "executado_em": "2026-12-05T01:45:10-03:00",
+      "periodo": "2026-12-01 a 2026-12-05",
       "consultas_ok": 4,
       "consultas_total": 4,
       "paginas_analisadas": 0,
@@ -42,16 +40,16 @@
       "erros": []
     },
     "google_news_rss": {
-      "executado_em": "2026-12-04T15:16:40-03:00",
-      "periodo": "2026-12-01 a 2026-12-04",
+      "executado_em": "2026-12-05T01:46:28-03:00",
+      "periodo": "2026-12-02 a 2026-12-05",
       "ufs_consultadas": 27,
       "consultas_ok": 27,
-      "atos_extraidos": 0,
-      "novos": 0,
+      "atos_extraidos": 1,
+      "novos": 1,
       "atualizados": 0,
       "erros": []
     }
   },
-  "ultima_execucao": "2026-12-04T15:16:40-03:00",
-  "total_atos": 361
+  "ultima_execucao": "2026-12-05T01:46:28-03:00",
+  "total_atos": 362
 }
