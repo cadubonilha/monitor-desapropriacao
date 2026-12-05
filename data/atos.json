@@ -1,5 +1,38 @@
 [
   {
+    "id": "52ab7a725dcb1d56",
+    "data_publicacao": "2026-12-04",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Botucatu",
+    "orgao_emissor": "Prefeitura Municipal de Botucatu",
+    "numero_ato": "14.061",
+    "resumo_contexto": "DECRETO Nº 14.061 de 2 de dezembro de 2026 “Declara de utilidade pública para fins de desapropriação amigável ou judic ia l a área a seguir descrita, necessária para abertura de via pública.” FÁBIO VIEIRA DE SOUZA LEITE, Prefeito Municipal de Botucatu, no uso de suas atribuições legais, e; CONSIDERANDO o suporte nos artigos 2º, 5º, “i”, e 6º do Decreto Lei Federal nº 3.365/1941; CONSIDERANDO o constante no Processo Administrat ivo nº 10.657/2026, D E C R E T A Art. 1° Fica declarada de …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3507506/2026-12-04/186959ce0e637fa361203097516e667460a93a24.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Viário/Rodovia"
+    ],
+    "matriculas": [
+      "64.081",
+      "49.829"
+    ],
+    "areas": [
+      "12,8328 ha"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3507506/2026-12-04/186959ce0e637fa361203097516e667460a93a24.txt",
+    "edicao": "3045A",
+    "coletado_em": "2026-12-05T15:13:43-03:00"
+  },
+  {
     "id": "9e27af1252bab15d",
     "data_publicacao": "2026-12-03",
     "esfera": "Municipal",
@@ -23,6 +56,102 @@
     "url_texto": null,
     "edicao": null,
     "coletado_em": "2026-12-05T01:46:02-03:00"
+  },
+  {
+    "id": "76be8b029b04c849",
+    "data_publicacao": "2026-12-03",
+    "esfera": "Municipal",
+    "uf": "SE",
+    "municipio": "Simão Dias",
+    "orgao_emissor": "Prefeitura Municipal de Simão Dias",
+    "numero_ato": "180/2026",
+    "resumo_contexto": "DECRETO Nº 180/2026 DE 18 DE SETEMBRO DE 2026 - Declara utilidade pública para fins de desapropriação, a área rural abaixo caracterizada e dá outras providências. ● DECRETO Nº 198/2026 DE 30 DE NOVEMBRO DE 2026 - Nomeia a servidora ADEILMA CRUZ ANDRÉ NUNES, para exercer em comissão o Cargo de Assessor III – CC - 018. ● DECRETO Nº 199/2026 DE 30 DE NOVEMBRO DE 2026 - Nomeia o servidor JOSÉ CARLOS AMARAL DE SOUZA, para exercer em comissão o Cargo de Assessor V – CC - 003. ● DECRETO Nº200/2026 DE …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2807105/2026-12-03/5b9721103721dd512b2d9c063571003239f9c04a.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "interesse_social",
+      "matricula",
+      "retificacao",
+      "revogacao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Educação",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [
+      "355,35 m²"
+    ],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2807105/2026-12-03/5b9721103721dd512b2d9c063571003239f9c04a.txt",
+    "edicao": "1493",
+    "coletado_em": "2026-12-05T15:13:46-03:00"
+  },
+  {
+    "id": "63f069180a278079",
+    "data_publicacao": "2026-12-03",
+    "esfera": "Municipal",
+    "uf": "SE",
+    "municipio": "Simão Dias",
+    "orgao_emissor": "Prefeitura Municipal de Simão Dias",
+    "numero_ato": "196/2026",
+    "resumo_contexto": "… de Rose Mery; IV - Lateral Esquerda: 34,50m (trinta e quatro vírgula cinquenta metros), confrontando com a Escola Municipal Maria Eloiza. Art. 1º. Fica declarada de UTILIDADE PÚBLICA, para fins de desapropriação, por via amigável ou judicial, com ônus para o Município, nos termos do Decreto-Lei nº 3.365, de 21 de junho de 1941, e suas alterações posteriores, a posse exercida por ROSE MERY DOS SANTOS, brasileira, inscrita no CPF sob o nº 009.xxx.135-64, com todas as construções, …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2807105/2026-12-03/5b9721103721dd512b2d9c063571003239f9c04a.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Educação",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [
+      "355,35 m²"
+    ],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2807105/2026-12-03/5b9721103721dd512b2d9c063571003239f9c04a.txt",
+    "edicao": "1493",
+    "coletado_em": "2026-12-05T15:13:46-03:00"
+  },
+  {
+    "id": "6cf994cbd141cdff",
+    "data_publicacao": "2026-12-03",
+    "esfera": "Municipal",
+    "uf": "SE",
+    "municipio": "Simão Dias",
+    "orgao_emissor": "Prefeitura Municipal de Simão Dias",
+    "numero_ato": "197/2026",
+    "resumo_contexto": "DECRETO Nº 197/2026 DE 30 DE NOVEMBRO DE 2026 - Altera o Decreto nº 180, de 18 de setembro de 2026, que declara de utilidade pública, para fins de desapropriação, área rural situada no Povoado Sítio Alto, e revoga o Decreto nº 196, de 19 de novembro de 2026. ● REPUBLICAÇÃO DO DECRETO Nº 180/2026 DE 18 DE SETEMBRO DE 2026 - Declara utilidade pública para fins de desapropriação, a área rural abaixo caracterizada e dá outras providências. ● DECRETO Nº 198/2026 DE 30 DE NOVEMBRO DE 2026 - Nomeia a …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2807105/2026-12-03/5b9721103721dd512b2d9c063571003239f9c04a.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "interesse_social",
+      "matricula",
+      "retificacao",
+      "revogacao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Educação",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [
+      "355,35 m²"
+    ],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2807105/2026-12-03/5b9721103721dd512b2d9c063571003239f9c04a.txt",
+    "edicao": "1493",
+    "coletado_em": "2026-12-05T15:13:46-03:00"
   },
   {
     "id": "ec679f1999cc41b2",
