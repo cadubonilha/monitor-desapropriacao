@@ -1,5 +1,37 @@
 [
   {
+    "id": "4f72b52419603f60",
+    "data_publicacao": "2026-12-05",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Poloni",
+    "orgao_emissor": "Prefeitura Municipal de Poloni",
+    "numero_ato": "2376/2026",
+    "resumo_contexto": "DECRETO Nº 2376/2026 - DECLARA DE UTILIDADE PÚBLICA, PARA FINS DE DESAPROPRIAÇÃO AMIGÁVEL OU JUDICIAL, ÁREA DE IMÓVEL SITUADA NO MUNICÍPIO DE POLONI, DESTINADA À PRESERVAÇÃO, PROTEÇÃO, CONSERVAÇÃO, RECUPERAÇÃO E VALORIZAÇÃO D DECRETO Nº 2376/2026 - Declara de utilidade pública, para fins de desapropriação amigável ou judicial, área de imóvel situada no Município de Poloni, destinada à preservação, proteção, conservação, recuperação e valorização do patrimônio histórico, cultural e …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3539905/2026-12-05/d40c2d278ff1a8539e9290f9a54aa1eab18b902b.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Viário/Rodovia"
+    ],
+    "matriculas": [
+      "1.387"
+    ],
+    "areas": [
+      "0,0974 ha"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3539905/2026-12-05/d40c2d278ff1a8539e9290f9a54aa1eab18b902b.txt",
+    "edicao": "1107",
+    "coletado_em": "2026-12-06T15:01:38-03:00"
+  },
+  {
     "id": "52ab7a725dcb1d56",
     "data_publicacao": "2026-12-04",
     "esfera": "Municipal",
