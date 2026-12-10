@@ -1,5 +1,38 @@
 [
   {
+    "id": "7d78a20e7124dcec",
+    "data_publicacao": "2026-12-09",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Avaré",
+    "orgao_emissor": "Prefeitura Municipal de Avaré",
+    "numero_ato": "8.776",
+    "resumo_contexto": "DECRETO Nº 8.776, DE 3 DE JUNHO DE 2026, QUE DECLARA DE UTILIDADE PÚBLICA, PARA FINS DE FUTURA ADEQUAÇÃO VIÁRIA, IMPLANTAÇÃO DE N O V O T R A Ç A D O , M E L H O R A M E N T O E REGULARIZAÇÃO DA ESTRADA M U N I C I P A L A V R - 0 7 0 – BENEDITO BRÁS DE OLIVEIRA ARRUDA, E DÁ OUTRAS PROVIDÊNCIAS. ROBERTO DE ARAUJO, Prefeito do Município da Estância Turística de Avaré, Estado de São Paulo, no uso das atribuições que lhe são conferidas por lei, e; CONSIDERANDO que o Decreto nº 8.776, de 3 de junho …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3504503/2026-12-09/5954d6e19a8bc24bf863ee2584489143d4b60460.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Viário/Rodovia"
+    ],
+    "matriculas": [
+      "42.331"
+    ],
+    "areas": [
+      "7.036,63 m²",
+      "31.522,31 m²",
+      "152231 ha"
+    ],
+    "score": 9,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3504503/2026-12-09/5954d6e19a8bc24bf863ee2584489143d4b60460.txt",
+    "edicao": "2895",
+    "coletado_em": "2026-12-10T08:35:07-03:00"
+  },
+  {
     "id": "59016eb6ee337fd0",
     "data_publicacao": "2026-12-09",
     "esfera": "Municipal",
@@ -16,15 +49,15 @@
     ],
     "finalidades": [],
     "matriculas": [
-      "43.374",
-      "13.810",
       "12.913",
-      "17.024"
+      "13.810",
+      "17.024",
+      "43.374"
     ],
     "areas": [
-      "50 m²",
       "467,00 m²",
       "475,00 m²",
+      "50 m²",
       "589,50 m²"
     ],
     "score": 11,
@@ -52,8 +85,8 @@
     "finalidades": [],
     "matriculas": [
       "21.340",
-      "29.024",
       "27.983",
+      "29.024",
       "43.947"
     ],
     "areas": [
