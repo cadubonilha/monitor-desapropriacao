@@ -1,5 +1,74 @@
 [
   {
+    "id": "59016eb6ee337fd0",
+    "data_publicacao": "2026-12-09",
+    "esfera": "Municipal",
+    "uf": "RJ",
+    "municipio": "Saquarema",
+    "orgao_emissor": "Prefeitura Municipal de Saquarema",
+    "numero_ato": "3.352",
+    "resumo_contexto": "… a necessidade de ampliar a rede municipal de assistência social e de proteção às mulheres em situação de vulnerabilidade e violência; DECRETA Art. 1º Ficam declarados de utilidade pública, para fins de desapropriação, nos termos das alíneas “g” e “m” do art. 5º do Decreto-Lei nº 3.365, de 21 de junho de 1941, os seguintes imóveis situados no Loteamento “Balneário Jaconé”, zona urbana do 3º Distrito de Saquarema/RJ, com área total de 2.006, 50 m²: I- lote nº 01 da quadra nº 1.901, com área …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3305505/2026-12-09/8fc5a66bd69c7089278bbc12f7201e7f8db6b49f.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [
+      "43.374",
+      "13.810",
+      "12.913",
+      "17.024"
+    ],
+    "areas": [
+      "50 m²",
+      "467,00 m²",
+      "475,00 m²",
+      "589,50 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3305505/2026-12-09/8fc5a66bd69c7089278bbc12f7201e7f8db6b49f.txt",
+    "edicao": "2051",
+    "coletado_em": "2026-12-09T21:13:56-03:00"
+  },
+  {
+    "id": "f6891ff3d06d527d",
+    "data_publicacao": "2026-12-09",
+    "esfera": "Municipal",
+    "uf": "RJ",
+    "municipio": "Saquarema",
+    "orgao_emissor": "Prefeitura Municipal de Saquarema",
+    "numero_ato": "3.353",
+    "resumo_contexto": "… promover políticas públicas que assegurem o bem-estar da coletividade, especialmente nas áreas de educação e infraestrutura pública; DECRETA Art. 1º Ficam declarados de utilidade pública, para fins de desapropriação, nos termos da alínea “m” do art. 5º do Decreto-Lei nº 3.365, de 21 de junho de 1941, os seguintes imóveis situados no Loteamento “Balneário Jaconé”, na zona urbana do 3º Distrito de Saquarema/RJ: I- lote nº 01 da quadra nº 2.304, com a área de 444,60 m², devidamente registrado …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3305505/2026-12-09/8fc5a66bd69c7089278bbc12f7201e7f8db6b49f.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [
+      "21.340",
+      "29.024",
+      "27.983",
+      "43.947"
+    ],
+    "areas": [
+      "444,60 m²",
+      "450,00 m²",
+      "894,60 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3305505/2026-12-09/8fc5a66bd69c7089278bbc12f7201e7f8db6b49f.txt",
+    "edicao": "2051",
+    "coletado_em": "2026-12-09T21:13:56-03:00"
+  },
+  {
     "id": "ac2142ff8a85518c",
     "data_publicacao": "2026-12-08",
     "esfera": "Municipal",
@@ -164,6 +233,35 @@
     "url_texto": "https://data.queridodiario.ok.org.br/3557105/2026-12-07/00a007dda4493501ff0cc28e67a742edc5b6a593.txt",
     "edicao": "2750",
     "coletado_em": "2026-12-08T05:39:57-03:00"
+  },
+  {
+    "id": "90cf9c658450b3ad",
+    "data_publicacao": "2026-12-07",
+    "esfera": "Municipal",
+    "uf": "RJ",
+    "municipio": "Areal",
+    "orgao_emissor": "Prefeitura Municipal de Areal",
+    "numero_ato": "2.656",
+    "resumo_contexto": "DECRETO Nº 2.656, DE 07 DE DEZEMBRO DE 2026. DECLARA A UTILIDADE PÚBLICA E O INTERESSE SOCIAL, PARA FINS DE DESAPROPRIAÇÃO, DO IMÓVEL QUE MENCIONA. O PREFEITO DO MUNICÍPIO DE AREAL, no uso de suas atribuições legais que lhe são conferidas pela Constituição Federal em seu Art. 5º, inciso XXIV, combinado com as disposições da Lei Orgânica do Município em seus artigos 82, inciso V, e 111, alínea “d”; do Decreto-Lei nº 3.365/1941, em seus artigos 2º, caput, 5º, alínea “i” e 15, caput; e, ainda, da …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3300225/2026-12-07/bb17f5d4c38346efbdc554d2c73ea08ffeca0744.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "interesse_social",
+      "matricula",
+      "urgencia",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [
+      "2.144"
+    ],
+    "areas": [],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3300225/2026-12-07/bb17f5d4c38346efbdc554d2c73ea08ffeca0744.txt",
+    "edicao": "3317",
+    "coletado_em": "2026-12-09T21:13:57-03:00"
   },
   {
     "id": "717ca48581952165",
