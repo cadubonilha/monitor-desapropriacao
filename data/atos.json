@@ -1,5 +1,125 @@
 [
   {
+    "id": "036be6cba3588c2e",
+    "data_publicacao": "2026-12-10",
+    "esfera": "Municipal",
+    "uf": "GO",
+    "municipio": "Goiânia",
+    "orgao_emissor": "Prefeitura Municipal de Goiânia",
+    "numero_ato": "229",
+    "resumo_contexto": "… 5º, alínea “i”, e art. 6º do Decreto-Lei federal nº 3.365, de 21 de junho de 1941, e o contido no Processo SEI nº 26.18.000003494-7, DECRETA: Art. 1º Ficam declaradas de utilidade pública, para fins de desapropriação, em favor do Município de Goiânia, as áreas de imóveis particulares situados na Fazenda São Domingos, no Município de Goiânia, Estado de Goiás, identificadas e descritas no Anexo deste Decreto, com área total de 103.237,52 m², destinadas à execução das obras de prolongamento da …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/5208707/2026-12-10/a1718cd414537f84e126238fb09540bdb2d2cf75.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "urgencia",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [
+      "103.237,52 m²"
+    ],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/5208707/2026-12-10/a1718cd414537f84e126238fb09540bdb2d2cf75.txt",
+    "edicao": "8921",
+    "coletado_em": "2026-12-10T23:51:37-03:00"
+  },
+  {
+    "id": "2e48ed9c00487e91",
+    "data_publicacao": "2026-12-10",
+    "esfera": "Municipal",
+    "uf": "BA",
+    "municipio": "Tucano",
+    "orgao_emissor": "Prefeitura Municipal de Tucano",
+    "numero_ato": "718",
+    "resumo_contexto": "DECRETO Nº 718, DE 10 DE DEZEMBRO DE 2026. “Altera o Decreto nº 693, de 09 de novembro de 2026 para acrescer os dados da matrícula imobiliária da área declarada de utilidade pública para fins de desapropriação, e dá outras providências”. O PREFEITO MUNICIPAL DE TUCANO, Estado da Bahia, no uso de suas atribuições legais, com fulcro no que lhe faculta a alínea “m”, do art. 5º, do Decreto Lei n 3.365 de 21 de junho de 1941, alterada pela Lei Federal nº 9.785, de 29 de janeiro de 1999 e em …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2931905/2026-12-10/7ce86072cd16019760454fffd2ca4a0619870b39.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "retificacao",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [
+      "10.213"
+    ],
+    "areas": [
+      "9.759,70 m²"
+    ],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2931905/2026-12-10/7ce86072cd16019760454fffd2ca4a0619870b39.txt",
+    "edicao": "3.991",
+    "coletado_em": "2026-12-10T23:51:40-03:00"
+  },
+  {
+    "id": "ffaa3b09aced1a45",
+    "data_publicacao": "2026-12-10",
+    "esfera": "Municipal",
+    "uf": "MG",
+    "municipio": "Contagem",
+    "orgao_emissor": "Prefeitura Municipal de Contagem",
+    "numero_ato": "2.154",
+    "resumo_contexto": "DECRETO Nº 2.154, DE 10 DE DEZEMBRO DE 2026. Declara de interesse social, para fins de desapropriação, o imóvel que especifica, destinado à regularização fundiária do Núcleo Informal Consolidado denominado Ocupação Pantanal e de seu entorno, e dá outras providências. O PREFEITO DO MUNICÍPIO DE CONTAGEM, no exercício da atribuição legal que lhe confere o inciso VII do art. 92 da Lei Orgânica do Município, e com fundamento na Lei Federal nº 4.132, de 10 de setembro de 1962, e na Lei Federal nº …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3118601/2026-12-10/1b94267cacd93fd40178c5ca33295e091506f4ab.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "interesse_social",
+      "matricula"
+    ],
+    "finalidades": [
+      "Habitação/Regularização"
+    ],
+    "matriculas": [
+      "190.161"
+    ],
+    "areas": [
+      "26.861,02 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3118601/2026-12-10/1b94267cacd93fd40178c5ca33295e091506f4ab.txt",
+    "edicao": "6429",
+    "coletado_em": "2026-12-10T23:51:40-03:00"
+  },
+  {
+    "id": "08424a0383a549fd",
+    "data_publicacao": "2026-12-09",
+    "esfera": "Municipal",
+    "uf": "AL",
+    "municipio": "São José da Laje",
+    "orgao_emissor": "Prefeitura Municipal de São José da Laje",
+    "numero_ato": null,
+    "resumo_contexto": "… C7 segue confrontando com propriedade de quem tem direito, com azimute de 42°53'0\", por 16.22 m, até o vértice C1, ponto inicial da descrição. § 5º As áreas declaradas de utilidade pública neste artigo totalizam 2.499,05 m², correspondentes à soma das parcelas descritas nos §§ 1º e 3º. Art. 2º A declaração de utilidade pública deste Decreto limita-se às parcelas descritas no art. 1º. As demais áreas dos imóveis de origem não são abrangidas por esta declaração. Art. 3º Os imóveis …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2700000/2026-12-09/7aeb4081576c50c168cebb60109a789919e1f263.pdf",
+    "tipo_ato": "Não identificado",
+    "tags": [
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Educação"
+    ],
+    "matriculas": [],
+    "areas": [
+      "2.499,05 m²",
+      "1.791,62 m²",
+      "707,43 m²"
+    ],
+    "score": 6,
+    "confianca": "media",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2708303/2026-12-09/3f6a20cf605a144893981248f020d119.txt",
+    "edicao": "2950",
+    "coletado_em": "2026-12-10T23:51:41-03:00"
+  },
+  {
     "id": "7d78a20e7124dcec",
     "data_publicacao": "2026-12-09",
     "esfera": "Municipal",
@@ -21,9 +141,9 @@
       "42.331"
     ],
     "areas": [
-      "7.036,63 m²",
+      "152231 ha",
       "31.522,31 m²",
-      "152231 ha"
+      "7.036,63 m²"
     ],
     "score": 9,
     "confianca": "alta",
@@ -100,6 +220,72 @@
     "url_texto": "https://data.queridodiario.ok.org.br/3305505/2026-12-09/8fc5a66bd69c7089278bbc12f7201e7f8db6b49f.txt",
     "edicao": "2051",
     "coletado_em": "2026-12-09T21:13:56-03:00"
+  },
+  {
+    "id": "051257256d0cdec0",
+    "data_publicacao": "2026-12-09",
+    "esfera": "Municipal",
+    "uf": "AL",
+    "municipio": "São José da Laje",
+    "orgao_emissor": "Prefeitura Municipal de São José da Laje",
+    "numero_ato": "095",
+    "resumo_contexto": "DECRETO Nº 095 - GPTV, DE 08 DE DEZEMBRO DE 2026. Revoga o Decreto nº 067 – GPTV, de 11 de agosto de 2026, e declara de utilidade pública áreas menores para fins de desapropriação, destinadas à implantação de Centro de Educação Infantil – Creche do Programa Criança Alagoana (Creche CRIA), e dá outras providências. O PREFEITO DO MUNICÍPIO DE TEOTÔNIO VILELA, ESTADO DE ALAGOAS, no uso das atribuições legais, em especial as previstas no art. 73, inciso XII, da Lei Orgânica do Município, e com …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2700000/2026-12-09/7aeb4081576c50c168cebb60109a789919e1f263.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "revogacao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Educação"
+    ],
+    "matriculas": [],
+    "areas": [
+      "1.791,62 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2708303/2026-12-09/3f6a20cf605a144893981248f020d119.txt",
+    "edicao": "2950",
+    "coletado_em": "2026-12-10T23:51:41-03:00"
+  },
+  {
+    "id": "46626c28ecba29e1",
+    "data_publicacao": "2026-12-09",
+    "esfera": "Municipal",
+    "uf": "BA",
+    "municipio": "Alagoinhas",
+    "orgao_emissor": "Prefeitura Municipal de Alagoinhas",
+    "numero_ato": "6.482",
+    "resumo_contexto": "DECRETO MUNICIPAL Nº 6.482, DE 09 DE OUTUBRO DE 2025, PARA ADEQUAR A DESCRIÇÃO TÉCNICA, A IDENTIFICAÇÃO REGISTRAL E A METRAGEM DAS ÁREAS DECLARADAS DE UTILIDADE PÚBLICA PARA FINS DE DESAPROPRIAÇÃO, E DÁ OUTRAS PROVIDÊNCIAS.” O PREFEITO DO MUNICÍPIO DE ALAGOINHAS, ESTADO DA BAHIA, no uso das atribuições legais que lhe são conferidas pela Lei Orgânica do Município, com fundamento no art. 5º, inciso XXIV, da Constituição Federal e nos arts. 5º, alínea “i”, e 6º do Decreto-Lei Federal nº 3.365, de …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2900702/2026-12-09/c47cc15992a6acd29659054482aba625957a016d.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "reforma_agraria",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [
+      "52.832",
+      "52.833"
+    ],
+    "areas": [
+      "39,1711 ha",
+      "11,5894 ha",
+      "50,7605 ha",
+      "507.605 m²",
+      "391.711 m²"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2900702/2026-12-09/c47cc15992a6acd29659054482aba625957a016d.txt",
+    "edicao": "5.940",
+    "coletado_em": "2026-12-10T23:51:38-03:00"
   },
   {
     "id": "ac2142ff8a85518c",
