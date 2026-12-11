@@ -1,5 +1,35 @@
 [
   {
+    "id": "70fd9495cccbac21",
+    "data_publicacao": "2026-12-10",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Poloni",
+    "orgao_emissor": "Prefeitura Municipal de Poloni",
+    "numero_ato": null,
+    "resumo_contexto": "… não obsta a efetivação da desapropriação, incidindo a declaração de utilidade pública diretamente sobre o imóvel descrito neste artigo. Art. 2.º A área declarada de utilidade pública por este Decreto destinase exclusivamente à construção e implantação de Cemitério Municipal, visando atender às necessidades essenciais dos serviços funerários e de sepultamento da população do Município de Poloni. Art. 3.º Ficam os órgãos competentes do Poder Executivo autorizados a promover as medidas …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3539905/2026-12-10/2be99bf8a4543e1024ea4ea7a8889dde5d971b37.pdf",
+    "tipo_ato": "Não identificado",
+    "tags": [
+      "matricula",
+      "urgencia",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Equipamento público"
+    ],
+    "matriculas": [
+      "23.804"
+    ],
+    "areas": [],
+    "score": 6,
+    "confianca": "media",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3539905/2026-12-10/2be99bf8a4543e1024ea4ea7a8889dde5d971b37.txt",
+    "edicao": "1108",
+    "coletado_em": "2026-12-11T09:22:32-03:00"
+  },
+  {
     "id": "036be6cba3588c2e",
     "data_publicacao": "2026-12-10",
     "esfera": "Municipal",
@@ -90,6 +120,70 @@
     "coletado_em": "2026-12-10T23:51:40-03:00"
   },
   {
+    "id": "9ed4541aff79d000",
+    "data_publicacao": "2026-12-10",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Jundiaí",
+    "orgao_emissor": "Prefeitura Municipal de Jundiaí",
+    "numero_ato": "37.003",
+    "resumo_contexto": "… 3.365, de 21 de junho de 1941, e face ao que consta do Processo Eletrônico SEI nº PMJ.0014424/2026, -------------------------------------------- Art. 1º Fica declarada de necessidade pública, para o fim de ser desapropriada judicialmente ou adquirida mediante acordo, o imóvel objeto da Matrícula nº 153.996, do 2º Oficial de Registro de Imóveis de Jundiaí, com área de terreno de 262,68m², e benfeitorias com área de 92,00m², localizada na Rua Madrid, nº 48, Vila São Sebastião, neste Município, …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3525904/2026-12-10/730dd0bc5d44dae394b1660db882d8246850ee1c.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "necessidade_publica"
+    ],
+    "finalidades": [
+      "Drenagem/Hídrico"
+    ],
+    "matriculas": [
+      "153.996"
+    ],
+    "areas": [
+      "262,68 m²",
+      "92,00 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3525904/2026-12-10/730dd0bc5d44dae394b1660db882d8246850ee1c.txt",
+    "edicao": "5924",
+    "coletado_em": "2026-12-11T09:22:32-03:00"
+  },
+  {
+    "id": "d787b404b3470d7e",
+    "data_publicacao": "2026-12-10",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Poloni",
+    "orgao_emissor": "Prefeitura Municipal de Poloni",
+    "numero_ato": "2379/2026",
+    "resumo_contexto": "DECRETO Nº 2379/2026 - DECLARA DE UTILIDADE PÚBLICA, PARA FINS DE DESAPROPRIAÇÃO AMIGÁVEL OU JUDICIAL, IMÓVEL RURAL QUE ESPECIFICA, DESTINADO À CONSTRUÇÃO E IMPLANTAÇÃO DE CEMITÉRIO MUNICIPAL, E DÁ OUTRAS PROVIDÊNCIAS. DECRETO Nº 2379/2026 - Declara de utilidade pública, para fins de desapropriação amigável ou judicial, imóvel rural que especifica, destinado à construção e implantação de Cemitério Municipal, e dá outras providências. DECRETO Nº 2379 POLONI - SP, 07 de dezembro de 2026 \"Declara …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3539905/2026-12-10/2be99bf8a4543e1024ea4ea7a8889dde5d971b37.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Equipamento público"
+    ],
+    "matriculas": [
+      "37.617"
+    ],
+    "areas": [
+      "2,0004 ha"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3539905/2026-12-10/2be99bf8a4543e1024ea4ea7a8889dde5d971b37.txt",
+    "edicao": "1108",
+    "coletado_em": "2026-12-11T09:22:32-03:00"
+  },
+  {
     "id": "08424a0383a549fd",
     "data_publicacao": "2026-12-09",
     "esfera": "Municipal",
@@ -108,8 +202,8 @@
     ],
     "matriculas": [],
     "areas": [
-      "2.499,05 m²",
       "1.791,62 m²",
+      "2.499,05 m²",
       "707,43 m²"
     ],
     "score": 6,
@@ -151,6 +245,70 @@
     "url_texto": "https://data.queridodiario.ok.org.br/3504503/2026-12-09/5954d6e19a8bc24bf863ee2584489143d4b60460.txt",
     "edicao": "2895",
     "coletado_em": "2026-12-10T08:35:07-03:00"
+  },
+  {
+    "id": "a2238403acec6820",
+    "data_publicacao": "2026-12-09",
+    "esfera": "Municipal",
+    "uf": "SE",
+    "municipio": "Divina Pastora",
+    "orgao_emissor": "Prefeitura Municipal de Divina Pastora",
+    "numero_ato": "084/2026",
+    "resumo_contexto": "… PRACA DA MATRIZ CEP: 49.650-000 TELEFONE: (79) 3271-1342 EMAIL: prefeitura@divinapastora.se.gov.br DIÁRIO OFICIAL DO MUNICÍPIO DEGRETA: Art. 1o Fica declarada de utilidade pública, para fins de desapropriação, por via amigável ou iudicial, e âreà de- terreno loeálizâda em RUA OUINTINO BOCAYIiVA, SiN, POVOADO BOMF|M, no Município cje Divina Pastora, Estacio cie Sergipe, de propriedade de Espólio de Jose Paes de Azevedo, destinada à construção da Creche do Programa AMEEI - Tipo ll. …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2802007/2026-12-09/9abe471326ab61ba72ba1b94aa157930f9854e93.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "interesse_social",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Educação",
+      "Lazer/Ambiental"
+    ],
+    "matriculas": [],
+    "areas": [
+      "5.408,00 m²"
+    ],
+    "score": 9,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2802007/2026-12-09/9abe471326ab61ba72ba1b94aa157930f9854e93.txt",
+    "edicao": "1703",
+    "coletado_em": "2026-12-11T09:22:25-03:00"
+  },
+  {
+    "id": "06e4b4ec3a93bf3a",
+    "data_publicacao": "2026-12-09",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Avanhandava",
+    "orgao_emissor": "Prefeitura Municipal de Avanhandava",
+    "numero_ato": "4.885",
+    "resumo_contexto": "DECRETO Nº 4.885 DE 09 DE DEZEMBRO DE 2026. “Declara de Utilidade Pública, para fins de desapropriação, imóvel procedente da matrícula nº 19.760 (parte), do Cartório de Registro de Imóveis da Comarca de Penápolis, Estado de São Paulo, constante de uma faixa de terreno com área total de 66,00 m², localizado na Rua Municipal com Rua do Café, município de Avanhandava, visando promover melhorias no sistema viário municipal e dá outras providências”. NORBERTO CÉSAR BERALDO, Prefeito Municipal de …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3504404/2026-12-09/f096509518ec455b060b639592d4c46ca90f0bde.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "interesse_social",
+      "matricula",
+      "necessidade_publica",
+      "urgencia",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Viário/Rodovia"
+    ],
+    "matriculas": [
+      "19.760"
+    ],
+    "areas": [
+      "66,00 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3504404/2026-12-09/f096509518ec455b060b639592d4c46ca90f0bde.txt",
+    "edicao": "1097",
+    "coletado_em": "2026-12-11T09:22:35-03:00"
   },
   {
     "id": "59016eb6ee337fd0",
@@ -274,11 +432,11 @@
       "52.833"
     ],
     "areas": [
-      "39,1711 ha",
       "11,5894 ha",
+      "39,1711 ha",
+      "391.711 m²",
       "50,7605 ha",
-      "507.605 m²",
-      "391.711 m²"
+      "507.605 m²"
     ],
     "score": 12,
     "confianca": "alta",
