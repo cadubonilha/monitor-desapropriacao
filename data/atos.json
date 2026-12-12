@@ -1,5 +1,38 @@
 [
   {
+    "id": "e5b267f2e2305e16",
+    "data_publicacao": "2026-12-11",
+    "esfera": "Municipal",
+    "uf": "PE",
+    "municipio": "Petrolina",
+    "orgao_emissor": "Prefeitura Municipal de Petrolina",
+    "numero_ato": "126",
+    "resumo_contexto": "DECRETO Nº 126 DE 11 DE DEZEMBRO DE 2026 EMENTA: Declara de utilidade pública, para fins de instituição de servidão administrativa, parcela de imóvel rural situado no Município de Petrolina/PE, destinada à ampliação do Sistema de Abastecimento de Água de Cristália, e dá outras providências. O PREFEITO DE PETROLINA, ESTADO DE PERNAMBUCO, no uso de suas atribuições legais, com fulcro no artigo 7°, inciso II e alínea ‘’f’’, da Lei Orgânica do Município e de acordo com o permissivo do art.2°, 5°, …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2611101/2026-12-11/265ce90c05c59de9af1d4af9ea9b8eb49d44fbed.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Saneamento"
+    ],
+    "matriculas": [
+      "64.364"
+    ],
+    "areas": [
+      "50,2560 ha"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2611101/2026-12-11/265ce90c05c59de9af1d4af9ea9b8eb49d44fbed.txt",
+    "edicao": "5.196",
+    "coletado_em": "2026-12-11T23:38:56-03:00"
+  },
+  {
     "id": "70fd9495cccbac21",
     "data_publicacao": "2026-12-10",
     "esfera": "Municipal",
