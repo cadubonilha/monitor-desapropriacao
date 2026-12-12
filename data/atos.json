@@ -1,5 +1,163 @@
 [
   {
+    "id": "6c51b5bbd3c0772c",
+    "data_publicacao": "2026-12-11",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Itapevi",
+    "orgao_emissor": "Prefeitura Municipal de Itapevi",
+    "numero_ato": "6.085",
+    "resumo_contexto": "DECRETO Nº 6.085, DE 08 DE DEZEMBRO DE 2026 “DECLARA DE UTILIDADE PÚBLICA, PARA FINS DE DESAPROPRIAÇÃO, ÁREA INTEGRANTE DE IMÓVEL URBANO LOCALIZADO NA ESTRADA SARGENTO WAGNER ODEVALDO SILVA, DE PROPRIEDADE DE JOAQUIM DE JESUS LUIZ, OBJETO DA MATRÍCULA Nº 64.696 DO CRI DE COTIA/SP, E DÁ OUTRAS PROVIDÊNCIAS.” MARCOS FERREIRA GODOY, Prefeito do Município de Itapevi, Estado de São Paulo, no uso das atribuições que lhe são conferidas pelo artigo 69 da Lei Orgânica do Município; CONSIDERANDO a …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3522505/2026-12-11/304502709a6e4ec9dc835c67b56b59bf1811d39e.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Drenagem/Hídrico",
+      "Saneamento",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [
+      "64.696"
+    ],
+    "areas": [
+      "1.752,84 m²"
+    ],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3522505/2026-12-11/304502709a6e4ec9dc835c67b56b59bf1811d39e.txt",
+    "edicao": "1632",
+    "coletado_em": "2026-12-12T09:29:37-03:00"
+  },
+  {
+    "id": "a2630d37d400d499",
+    "data_publicacao": "2026-12-11",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Itapevi",
+    "orgao_emissor": "Prefeitura Municipal de Itapevi",
+    "numero_ato": "6.087",
+    "resumo_contexto": "DECRETO Nº 6.087, DE 08 DE DEZEMBRO DE 2026 “DECLARA DE UTILIDADE PÚBLICA, PARA FINS DE DESAPROPRIAÇÃO, ÁREA INTEGRANTE DE IMÓVEL URBANO LOCALIZADO NA ESTRADA SARGENTO WAGNER ODEVALDO SILVA, DE PROPRIEDADE DE FRANCISCO ALVES LOPES, OBJETO DA MATRÍCULA Nº 28.188 DO CRI DE ITAPEVI/SP, E DÁ OUTRAS PROVIDÊNCIAS.” MARCOS FERREIRA GODOY, Prefeito do Município de Itapevi, Estado de São Paulo, no uso das atribuições que lhe são conferidas pelo artigo 69 da Lei Orgânica do Município; CONSIDERANDO a …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3522505/2026-12-11/304502709a6e4ec9dc835c67b56b59bf1811d39e.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Drenagem/Hídrico",
+      "Saneamento",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [
+      "28.188"
+    ],
+    "areas": [
+      "7.196,37 m²"
+    ],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3522505/2026-12-11/304502709a6e4ec9dc835c67b56b59bf1811d39e.txt",
+    "edicao": "1632",
+    "coletado_em": "2026-12-12T09:29:37-03:00"
+  },
+  {
+    "id": "93f0278302b60ec3",
+    "data_publicacao": "2026-12-11",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Itapevi",
+    "orgao_emissor": "Prefeitura Municipal de Itapevi",
+    "numero_ato": "5.951",
+    "resumo_contexto": "DECRETO Nº 5.951, DE 20 DE JANEIRO DE 2025, E DECLARA DE UTILIDADE PÚBLICA, PARA FINS DE DESAPROPRIAÇÃO, ÁREA DE 65.565,81 M² SITUADA NA AVENIDA LEDA PANTALENA, BAIRRO SÃO JOÃO, ITAPEVI/SP, DESTINADA À IMPLANTAÇÃO DE RESERVATÓRIO PARA RETENÇÃO DE CHEIAS.” MARCOS FERREIRA GODOY, Prefeito do Município de Itapevi, Estado de São Paulo, no uso das atribuições conferidas pelo artigo 69 da Lei Orgânica do Município e com fundamento nos artigos 5º, alínea “i”, e 6º do Decreto-Lei Federal nº 3.365, de …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3522505/2026-12-11/304502709a6e4ec9dc835c67b56b59bf1811d39e.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Drenagem/Hídrico",
+      "Saneamento"
+    ],
+    "matriculas": [
+      "25.608"
+    ],
+    "areas": [
+      "65.565,81 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3522505/2026-12-11/304502709a6e4ec9dc835c67b56b59bf1811d39e.txt",
+    "edicao": "1632",
+    "coletado_em": "2026-12-12T09:29:37-03:00"
+  },
+  {
+    "id": "46f6f5bbc46e0413",
+    "data_publicacao": "2026-12-11",
+    "esfera": "Municipal",
+    "uf": "RJ",
+    "municipio": "Saquarema",
+    "orgao_emissor": "Prefeitura Municipal de Saquarema",
+    "numero_ato": "3.359",
+    "resumo_contexto": "… Considerando a necessidade de ampliar a infraestrutura pública municipal, visando ao atendimento das necessidades da coletividade; DECRETA Art. 1º Fica declarado de utilidade pública, para fins de desapropriação, nos termos da alínea “m” do art. 5º do Decreto- -Lei nº 3.365, de 21 de junho de 1941, o lote de terreno nº 221/222-Remembrados, da quadra nº 15, com área de 2.340,00 m², situado no Loteamento “Vila Mar de Saquarema”, no lugar de Itaúna, zona urbana do 1º Distrito de …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3305505/2026-12-11/6300e10d29df81c04f7bf66637047215b4804389.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "urgencia",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [
+      "49.838"
+    ],
+    "areas": [
+      "2.340,00 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3305505/2026-12-11/6300e10d29df81c04f7bf66637047215b4804389.txt",
+    "edicao": "2053",
+    "coletado_em": "2026-12-12T09:29:37-03:00"
+  },
+  {
+    "id": "11c869666b368b28",
+    "data_publicacao": "2026-12-11",
+    "esfera": "Municipal",
+    "uf": "RJ",
+    "municipio": "Saquarema",
+    "orgao_emissor": "Prefeitura Municipal de Saquarema",
+    "numero_ato": "3.360",
+    "resumo_contexto": "… Considerando a necessidade de ampliar a infraestrutura pública municipal, visando ao atendimento das necessidades da coletividade; DECRETA Art. 1º Ficam declarados de utilidade pública, para fins de desapropriação, nos termos da alínea “m” do art. 5º do Decreto-Lei nº 3.365, de 21 de junho de 1941, os lotes de terrenos nºs 327 e 328 da quadra nº 21, com área total de 3.000,00 m², situados no Loteamento “Vila Mar de Saquarema”, no lugar de Itaúna, zona urbana do 1º Distrito de …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3305505/2026-12-11/6300e10d29df81c04f7bf66637047215b4804389.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "urgencia",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [
+      "66.485"
+    ],
+    "areas": [
+      "3.000,00 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3305505/2026-12-11/6300e10d29df81c04f7bf66637047215b4804389.txt",
+    "edicao": "2053",
+    "coletado_em": "2026-12-12T09:29:37-03:00"
+  },
+  {
     "id": "e5b267f2e2305e16",
     "data_publicacao": "2026-12-11",
     "esfera": "Municipal",
