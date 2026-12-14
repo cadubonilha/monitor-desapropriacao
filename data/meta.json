@@ -1,23 +1,27 @@
 {
   "fontes": {
     "querido_diario": {
-      "executado_em": "2026-12-13T07:23:58-03:00",
+      "executado_em": "2026-12-13T22:23:12-03:00",
       "periodo": "2026-12-09 a 2026-12-13",
       "modo": "indexacao",
-      "consultas_ok": 4,
+      "consultas_ok": 0,
       "consultas_total": 5,
-      "diarios_candidatos": 27,
-      "textos_integrais_baixados": 27,
-      "atos_extraidos": 24,
+      "diarios_candidatos": 0,
+      "textos_integrais_baixados": 0,
+      "atos_extraidos": 0,
       "novos": 0,
-      "atualizados": 2,
+      "atualizados": 0,
       "erros": [
-        "consulta falhou: (\"utilidade pública\" | \"utilidade publica\") + (desapropria* | expropria*) (offset 0)"
+        "consulta falhou: (\"utilidade pública\" | \"utilidade publica\") + (desapropria* | expropria*) (offset 0)",
+        "consulta falhou: (\"interesse social\") + (desapropria* | expropria*) (offset 0)",
+        "consulta falhou: (\"necessidade pública\" | \"necessidade publica\") + (desapropria* | expropria*) (offset 0)",
+        "consulta falhou: (\"servidão administrativa\" | \"servidao administrativa\") + decreto (offset 0)",
+        "consulta falhou: (\"3.365\" | \"3365\") + decret* (offset 0)"
       ],
-      "base_api": "https://api.queridodiario.org.br"
+      "base_api": null
     },
     "dou": {
-      "executado_em": "2026-12-13T07:24:02-03:00",
+      "executado_em": "2026-12-13T22:23:17-03:00",
       "periodo": "2026-12-11 a 2026-12-13",
       "modo": "leitura",
       "materias_analisadas": 0,
@@ -31,7 +35,7 @@
       ]
     },
     "dioe_pr": {
-      "executado_em": "2026-12-13T07:24:07-03:00",
+      "executado_em": "2026-12-13T22:23:22-03:00",
       "periodo": "2026-12-09 a 2026-12-13",
       "consultas_ok": 4,
       "consultas_total": 4,
@@ -42,7 +46,7 @@
       "erros": []
     },
     "google_news_rss": {
-      "executado_em": "2026-12-13T07:25:26-03:00",
+      "executado_em": "2026-12-13T22:24:41-03:00",
       "periodo": "2026-12-10 a 2026-12-13",
       "ufs_consultadas": 27,
       "consultas_ok": 27,
@@ -52,6 +56,6 @@
       "erros": []
     }
   },
-  "ultima_execucao": "2026-12-13T07:25:26-03:00",
+  "ultima_execucao": "2026-12-13T22:24:41-03:00",
   "total_atos": 395
 }
