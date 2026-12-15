@@ -1,41 +1,36 @@
 {
   "fontes": {
     "querido_diario": {
-      "executado_em": "2026-12-14T08:12:51-03:00",
-      "periodo": "2026-12-10 a 2026-12-14",
+      "executado_em": "2026-12-15T03:52:43-03:00",
+      "periodo": "2026-12-11 a 2026-12-15",
       "modo": "indexacao",
-      "consultas_ok": 1,
+      "consultas_ok": 5,
       "consultas_total": 5,
-      "diarios_candidatos": 3,
-      "textos_integrais_baixados": 3,
-      "atos_extraidos": 3,
+      "diarios_candidatos": 16,
+      "textos_integrais_baixados": 16,
+      "atos_extraidos": 13,
       "novos": 0,
-      "atualizados": 0,
-      "erros": [
-        "consulta falhou: (\"interesse social\") + (desapropria* | expropria*) (offset 0)",
-        "consulta falhou: (\"necessidade pública\" | \"necessidade publica\") + (desapropria* | expropria*) (offset 0)",
-        "consulta falhou: (\"servidão administrativa\" | \"servidao administrativa\") + decreto (offset 0)",
-        "consulta falhou: (\"3.365\" | \"3365\") + decret* (offset 0)"
-      ],
+      "atualizados": 1,
+      "erros": [],
       "base_api": "https://api.queridodiario.org.br"
     },
     "dou": {
-      "executado_em": "2026-12-14T08:12:57-03:00",
-      "periodo": "2026-12-12 a 2026-12-14",
+      "executado_em": "2026-12-15T03:52:48-03:00",
+      "periodo": "2026-12-13 a 2026-12-15",
       "modo": "leitura",
       "materias_analisadas": 0,
       "atos_extraidos": 0,
       "novos": 0,
       "atualizados": 0,
       "erros": [
-        "leitura 2026-12-12 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
         "leitura 2026-12-13 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
-        "leitura 2026-12-14 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)"
+        "leitura 2026-12-14 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
+        "leitura 2026-12-15 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)"
       ]
     },
     "dioe_pr": {
-      "executado_em": "2026-12-14T08:13:03-03:00",
-      "periodo": "2026-12-10 a 2026-12-14",
+      "executado_em": "2026-12-15T03:52:53-03:00",
+      "periodo": "2026-12-11 a 2026-12-15",
       "consultas_ok": 4,
       "consultas_total": 4,
       "paginas_analisadas": 0,
@@ -45,8 +40,8 @@
       "erros": []
     },
     "google_news_rss": {
-      "executado_em": "2026-12-14T08:14:21-03:00",
-      "periodo": "2026-12-11 a 2026-12-14",
+      "executado_em": "2026-12-15T03:54:12-03:00",
+      "periodo": "2026-12-12 a 2026-12-15",
       "ufs_consultadas": 27,
       "consultas_ok": 27,
       "atos_extraidos": 0,
@@ -55,6 +50,6 @@
       "erros": []
     }
   },
-  "ultima_execucao": "2026-12-14T08:14:21-03:00",
+  "ultima_execucao": "2026-12-15T03:54:12-03:00",
   "total_atos": 395
 }
