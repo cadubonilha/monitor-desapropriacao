@@ -29,6 +29,69 @@
     "coletado_em": "2026-12-16T01:27:34-03:00"
   },
   {
+    "id": "4838ccc2bde2f6f5",
+    "data_publicacao": "2026-12-14",
+    "esfera": "Municipal",
+    "uf": "PR",
+    "municipio": "Londrina",
+    "orgao_emissor": "Prefeitura Municipal de Londrina",
+    "numero_ato": "1506",
+    "resumo_contexto": "DECRETO Nº 1506 DE 08 DE DEZEMBRO DE 2026 SÚMULA: Declara de utilidade pública área de terras para fins de desapropriação, destinada à consecução do viaduto da Rua Primo Campana. O PREFEITO DO MUNICÍPIO DE LONDRINA, ESTADO DO PARANÁ, no exercício de suas atribuições legais e em conformidade com o disposto nos artigos 2º, 5º, alíneas \"h\" e \"i\" e 6º do Decreto-Lei nº 3.365 de 1941 e considerando os processos SEI 19.008.183193/2026-21, 19.021.126580/2026-91 e demais relacionados, DECRETA: Art. 1º …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/4113700/2026-12-14/a41405ee274fc73ba02c35b7a4d6d27b85b3692b.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Viário/Rodovia"
+    ],
+    "matriculas": [
+      "90.732"
+    ],
+    "areas": [
+      "1.045,43 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/4113700/2026-12-14/a41405ee274fc73ba02c35b7a4d6d27b85b3692b.txt",
+    "edicao": "5941",
+    "coletado_em": "2026-12-16T16:36:51-03:00"
+  },
+  {
+    "id": "93d779cc41c14eb1",
+    "data_publicacao": "2026-12-14",
+    "esfera": "Municipal",
+    "uf": "PR",
+    "municipio": "Londrina",
+    "orgao_emissor": "Prefeitura Municipal de Londrina",
+    "numero_ato": "1509",
+    "resumo_contexto": "DECRETO Nº 1509 DE 08 DE DEZEMBRO DE 2026 SÚMULA: Declara de utilidade pública área de terras para fins de desapropriação, destinada à pavimentação, prolongamento e duplicação da Rua Pedro Boratin. O PREFEITO DO MUNICÍPIO DE LONDRINA, ESTADO DO PARANÁ, no exercício de suas atribuições legais e em conformidade com o disposto nos artigos 2º, 5º, alíneas \"h\" e \"i\" e 6º do Decreto-Lei nº 3.365 de 1941 e considerando os processos SEI 19.008.183177/2026-38, 19.021.155025/2026-77 e demais …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/4113700/2026-12-14/a41405ee274fc73ba02c35b7a4d6d27b85b3692b.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Viário/Rodovia"
+    ],
+    "matriculas": [
+      "99.468"
+    ],
+    "areas": [
+      "4.220,77 m²"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/4113700/2026-12-14/a41405ee274fc73ba02c35b7a4d6d27b85b3692b.txt",
+    "edicao": "5941",
+    "coletado_em": "2026-12-16T16:36:51-03:00"
+  },
+  {
     "id": "6c51b5bbd3c0772c",
     "data_publicacao": "2026-12-11",
     "esfera": "Municipal",
