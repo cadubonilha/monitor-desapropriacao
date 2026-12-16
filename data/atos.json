@@ -1,5 +1,34 @@
 [
   {
+    "id": "01eb1dcb677c36c3",
+    "data_publicacao": "2026-12-14",
+    "esfera": "Municipal",
+    "uf": "BA",
+    "municipio": "Alcobaça",
+    "orgao_emissor": "Prefeitura Municipal de Alcobaça",
+    "numero_ato": "1146/2026",
+    "resumo_contexto": "DECRETO MUNICIPAL Nº 1146/2026, 14 DE DEZEMBRO DE 2026 Declara de utilidade pública, para fins de desapropriação, as benfeitorias, acessões e direitos incidentes sobre a área de 494,00 m² situada na Avenida Atlântica, s/nº, Loteamento Luma Maria, necessários à execução da obra de pavimentação asfáltica da Via Orla, ressalvado o domínio da União, e dá outras providências. O PREFEITO MUNICIPAL DE ALCOBAÇA, Estado da Bahia, no uso das atribuições que lhe conferem a Lei Orgânica do Município (art. …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2900801/2026-12-14/953932df910ba7400669a4d8aba7b64c8460ec23.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [
+      "494,00 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2900801/2026-12-14/953932df910ba7400669a4d8aba7b64c8460ec23.txt",
+    "edicao": "3.052",
+    "coletado_em": "2026-12-16T01:27:34-03:00"
+  },
+  {
     "id": "6c51b5bbd3c0772c",
     "data_publicacao": "2026-12-11",
     "esfera": "Municipal",
