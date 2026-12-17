@@ -27,6 +27,39 @@
     "coletado_em": "2026-12-17T00:34:35-03:00"
   },
   {
+    "id": "223c546b2ca07257",
+    "data_publicacao": "2026-12-15",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Jundiaí",
+    "orgao_emissor": "Prefeitura Municipal de Jundiaí",
+    "numero_ato": "37.029",
+    "resumo_contexto": "DECRETO Nº 37.029, DE 10 DE DEZEMBRO DE 2026 Declara de utilidade pública, para fins de instituição de servidão administrativa em favor da DAE S/A - Água e Esgoto, área de imóvel localizada na Avenida da Uva, Bairro do Poste, destinada à implantação de rede coletora de esgoto, e dá outras providências. GUSTAVO MARTINELLI, Prefeito do Município de Jundiaí, Estado de São Paulo, no uso de suas atribuições legais, especialmente as que lhe são conferidas pelo Decreto-Lei Federal nº 3.365, de 21 de …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3525904/2026-12-15/5dacf607398a83628019f5d71e7e3302a2fe755e.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Saneamento"
+    ],
+    "matriculas": [
+      "167.051"
+    ],
+    "areas": [
+      "408,88 m²"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3525904/2026-12-15/5dacf607398a83628019f5d71e7e3302a2fe755e.txt",
+    "edicao": "5927",
+    "coletado_em": "2026-12-17T12:57:48-03:00"
+  },
+  {
     "id": "01eb1dcb677c36c3",
     "data_publicacao": "2026-12-14",
     "esfera": "Municipal",
