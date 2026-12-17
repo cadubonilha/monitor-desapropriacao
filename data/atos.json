@@ -1,5 +1,32 @@
 [
   {
+    "id": "91906a8e34a3d7a0",
+    "data_publicacao": "2026-12-16",
+    "esfera": "Municipal",
+    "uf": "SE",
+    "municipio": "Estância",
+    "orgao_emissor": "Prefeitura Municipal de Estância",
+    "numero_ato": "9.754",
+    "resumo_contexto": "DECRETO 9.754, DE 16 DE DEZEMBRO DE 2026-Declara de utilidade pública, para fins de desapropriação e instituição de servidão administrativa, as áreas que especifica e dá outras providências. LEI Nº 2.633 , DE 16 DE DEZEMBRO DE 2026-Denomina “Rua José Hilário Filho” a via pública sem denominação oficial, localizada no Povoado Porto do Mato, no Município de Estância/SE, e dá outras providências. Acesse o QR Code e tenha acesso a esse diário na íntegra Quarta-feira 16 de Dezembro de 2026 2 - Ano …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2802106/2026-12-16/8e19a3265e03f9df2c74c9a7c13122dc09176560.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Lazer/Ambiental"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 8,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2802106/2026-12-16/8e19a3265e03f9df2c74c9a7c13122dc09176560.txt",
+    "edicao": "5362",
+    "coletado_em": "2026-12-17T00:34:35-03:00"
+  },
+  {
     "id": "01eb1dcb677c36c3",
     "data_publicacao": "2026-12-14",
     "esfera": "Municipal",
