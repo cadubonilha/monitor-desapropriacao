@@ -1,5 +1,69 @@
 [
   {
+    "id": "284fbd4410e12acb",
+    "data_publicacao": "2026-12-17",
+    "esfera": "Municipal",
+    "uf": "BA",
+    "municipio": "Alcobaça",
+    "orgao_emissor": "Prefeitura Municipal de Alcobaça",
+    "numero_ato": null,
+    "resumo_contexto": "… CNPJ: 13.761.721/0001-66 3 ANEXO ÚNICO DO DECRETO MUNICIPAL Nº ____/2026 Memoriais descritivos, quadros de coordenadas e mapas planimétricos das áreas declaradas de utilidade pública — Avenida Atlântica, Alcobaça/BA (Via Orla) ÁREA 1 (art. 1º, inciso I) ADOLFO JULIANO CANDIDO SOARES — CPF 977.982.076-00 — Insc. 01.02.094.1848.001 — Matrícula nº 24 — Av. Atlântica, nº 4.011, Praia do Farol — Área: 1.800,00 m² · Perímetro: 220,00 m Memorial descritivo (09/12/2026): Inicia-se a descrição …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2900801/2026-12-17/0de81f16665799920ac410ecfeddac50fe010f5a.pdf",
+    "tipo_ato": "Não identificado",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Lazer/Ambiental"
+    ],
+    "matriculas": [],
+    "areas": [
+      "1.800,00 m²"
+    ],
+    "score": 6,
+    "confianca": "media",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2900801/2026-12-17/0de81f16665799920ac410ecfeddac50fe010f5a.txt",
+    "edicao": "3.060",
+    "coletado_em": "2026-12-17T23:45:37-03:00"
+  },
+  {
+    "id": "7f1e445ddabdd5b6",
+    "data_publicacao": "2026-12-17",
+    "esfera": "Municipal",
+    "uf": "BA",
+    "municipio": "Alcobaça",
+    "orgao_emissor": "Prefeitura Municipal de Alcobaça",
+    "numero_ato": "1.149/2026",
+    "resumo_contexto": "DECRETO MUNICIPAL Nº 1.149/2026, DE 17 DE DEZEMBRO DE 2026 Declara de utilidade pública, para fins de desapropriação, as áreas que especifica, situadas na Avenida Atlântica, neste Município, necessárias à execução da obra de pavimentação asfáltica da Via Orla, em complemento ao Decreto Municipal nº 1.1146/2026, e dá outras providências. O PREFEITO MUNICIPAL DE ALCOBAÇA, Estado da Bahia, no uso das atribuições que lhe conferem a Lei Orgânica do Município e o art. 6º do Decreto-Lei nº 3.365, de …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2900801/2026-12-17/0de81f16665799920ac410ecfeddac50fe010f5a.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Viário/Rodovia"
+    ],
+    "matriculas": [
+      "12.310"
+    ],
+    "areas": [
+      "1.800,00 m²",
+      "1.751,56 m²",
+      "993,20 m²"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2900801/2026-12-17/0de81f16665799920ac410ecfeddac50fe010f5a.txt",
+    "edicao": "3.060",
+    "coletado_em": "2026-12-17T23:45:37-03:00"
+  },
+  {
     "id": "91906a8e34a3d7a0",
     "data_publicacao": "2026-12-16",
     "esfera": "Municipal",
@@ -25,6 +89,36 @@
     "url_texto": "https://data.queridodiario.ok.org.br/2802106/2026-12-16/8e19a3265e03f9df2c74c9a7c13122dc09176560.txt",
     "edicao": "5362",
     "coletado_em": "2026-12-17T00:34:35-03:00"
+  },
+  {
+    "id": "a9cd876a99051abb",
+    "data_publicacao": "2026-12-16",
+    "esfera": "Municipal",
+    "uf": "BA",
+    "municipio": "Alcobaça",
+    "orgao_emissor": "Prefeitura Municipal de Alcobaça",
+    "numero_ato": "1.148",
+    "resumo_contexto": "… do povo (art. 10 da Lei nº 7.661/1988); CONSIDERANDO que, pelo Decreto Municipal nº1.146/2026, publicado no Diário Oficial do Município em 14/11/2026, foram declarados de utilidade pública, para fins de desapropriação, as benfeitorias, as acessões e os direitos incidentes sobre a área de 494,00 m² onde se situa a edificação, necessários à execução da obra de pavimentação asfáltica da Via Orla (Rodovia BA S/C, trecho Acesso BA-290 – BA-001), ressalvado o domínio da União; CONSIDERANDO que a …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2900801/2026-12-16/b99aa79de14afb40967c1ed5dd359f4b1f49685f.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "urgencia",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Lazer/Ambiental",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [
+      "494,00 m²"
+    ],
+    "score": 9,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2900801/2026-12-16/b99aa79de14afb40967c1ed5dd359f4b1f49685f.txt",
+    "edicao": "3.056",
+    "coletado_em": "2026-12-17T23:45:37-03:00"
   },
   {
     "id": "223c546b2ca07257",

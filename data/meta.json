@@ -1,21 +1,21 @@
 {
   "fontes": {
     "querido_diario": {
-      "executado_em": "2026-12-17T12:57:51-03:00",
+      "executado_em": "2026-12-17T23:45:41-03:00",
       "periodo": "2026-12-13 a 2026-12-17",
       "modo": "indexacao",
       "consultas_ok": 5,
       "consultas_total": 5,
-      "diarios_candidatos": 11,
-      "textos_integrais_baixados": 11,
-      "atos_extraidos": 5,
-      "novos": 1,
+      "diarios_candidatos": 15,
+      "textos_integrais_baixados": 15,
+      "atos_extraidos": 8,
+      "novos": 3,
       "atualizados": 0,
       "erros": [],
-      "base_api": "https://queridodiario.ok.org.br/api"
+      "base_api": "https://api.queridodiario.org.br"
     },
     "dou": {
-      "executado_em": "2026-12-17T12:57:56-03:00",
+      "executado_em": "2026-12-18T00:09:40-03:00",
       "periodo": "2026-12-15 a 2026-12-17",
       "modo": "leitura",
       "materias_analisadas": 0,
@@ -23,25 +23,25 @@
       "novos": 0,
       "atualizados": 0,
       "erros": [
-        "leitura 2026-12-15 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
-        "leitura 2026-12-16 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
-        "leitura 2026-12-17 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)"
+        "leitura 2026-12-15 do1: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+        "leitura 2026-12-16 do1: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+        "leitura 2026-12-17 do1: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
       ]
     },
     "dioe_pr": {
-      "executado_em": "2026-12-17T12:58:02-03:00",
-      "periodo": "2026-12-13 a 2026-12-17",
+      "executado_em": "2026-12-18T00:09:45-03:00",
+      "periodo": "2026-12-14 a 2026-12-18",
       "consultas_ok": 4,
       "consultas_total": 4,
-      "paginas_analisadas": 0,
+      "paginas_analisadas": 1,
       "atos_extraidos": 0,
       "novos": 0,
       "atualizados": 0,
       "erros": []
     },
     "google_news_rss": {
-      "executado_em": "2026-12-17T12:59:20-03:00",
-      "periodo": "2026-12-14 a 2026-12-17",
+      "executado_em": "2026-12-18T00:11:04-03:00",
+      "periodo": "2026-12-15 a 2026-12-18",
       "ufs_consultadas": 27,
       "consultas_ok": 27,
       "atos_extraidos": 0,
@@ -50,6 +50,6 @@
       "erros": []
     }
   },
-  "ultima_execucao": "2026-12-17T12:59:20-03:00",
-  "total_atos": 400
+  "ultima_execucao": "2026-12-18T00:11:04-03:00",
+  "total_atos": 403
 }
