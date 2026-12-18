@@ -30,6 +30,36 @@
     "coletado_em": "2026-12-17T23:45:37-03:00"
   },
   {
+    "id": "45c4118c1f171163",
+    "data_publicacao": "2026-12-17",
+    "esfera": "Municipal",
+    "uf": "BA",
+    "municipio": "Mascote",
+    "orgao_emissor": "Prefeitura Municipal de Mascote",
+    "numero_ato": "042",
+    "resumo_contexto": "DECRETO Nº 042, DE 14 DE DEZEMBRO DE 2026. “Declara de interesse social, para fins de desapropriação, área situada na Rua Vitório Nunes, no Município de Mascote, Bahia, destinada à construção de habitações populares.” O PREFEITO MUNICIPAL DE MASCOTE, ESTADO DA BAHIA, no uso de suas atribuições previstas na Lei Orgânica Municipal, com fundamento nos arts. 5º, XXIV, e 23, IX, da Constituição Federal, nos arts. 1º, 2º, V, 3º e 5º da Lei nº 4.132, de 10 de setembro de 1962, e no art. 6º do …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2920908/2026-12-17/5d45c39899403f3d78a99b07cbb4ccd6c790afd3.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "interesse_social",
+      "retificacao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Habitação/Regularização"
+    ],
+    "matriculas": [],
+    "areas": [
+      "2.412,74 m²"
+    ],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2920908/2026-12-17/5d45c39899403f3d78a99b07cbb4ccd6c790afd3.txt",
+    "edicao": "2.399",
+    "coletado_em": "2026-12-18T12:58:45-03:00"
+  },
+  {
     "id": "7f1e445ddabdd5b6",
     "data_publicacao": "2026-12-17",
     "esfera": "Municipal",
