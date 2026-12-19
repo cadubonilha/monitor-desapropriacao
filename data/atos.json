@@ -1,5 +1,29 @@
 [
   {
+    "id": "180592da7695bcc9",
+    "data_publicacao": "2026-12-18",
+    "esfera": "Estadual",
+    "uf": "MG",
+    "municipio": null,
+    "orgao_emissor": "www.gov.br",
+    "numero_ato": null,
+    "resumo_contexto": "Decretos autorizam desapropriação de imóveis rurais em três territórios quilombolas em Minas Gerais - www.gov.br. Decretos autorizam desapropriação de imóveis rurais em três territórios quilombolas em Minas Gerais www.gov.br",
+    "url_fonte": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVjhJbDZTZ3kybHNFWTJ4aUFOOTk4NlBRUXdXM3VDRXBNUllxMXJULTZ5WWVScVU0Yk9CYkotQ0dzTmRub3J3RjVLVlJZeUQtaGltZlVzMkdER2NPNmZPSU9oUTkzX3R4WmUwY0FDV1pMVk5hU0ZHMHhkQlNtdlNxbHExWmNUeFloSHRfbjFTTVloT0J4cWE2d2ZvMm9KQmVWSGVMR1VFMU85WGFiVVRiRmgxNS1STWNCeE5nZU1QWWlYNzJ6N2RJUE81SnItU1FNWVZscENHdG1JaUZFRVJIX2ZR?oc=5",
+    "tipo_ato": "Notícia oficial",
+    "tags": [
+      "fonte_secundaria"
+    ],
+    "finalidades": [],
+    "matriculas": [],
+    "areas": [],
+    "score": 4,
+    "confianca": "baixa",
+    "fonte": "google_news_rss",
+    "url_texto": null,
+    "edicao": null,
+    "coletado_em": "2026-12-18T23:43:19-03:00"
+  },
+  {
     "id": "284fbd4410e12acb",
     "data_publicacao": "2026-12-17",
     "esfera": "Municipal",
@@ -60,6 +84,36 @@
     "coletado_em": "2026-12-18T12:58:45-03:00"
   },
   {
+    "id": "7edb4bd36ba3b4c7",
+    "data_publicacao": "2026-12-17",
+    "esfera": "Municipal",
+    "uf": "PR",
+    "municipio": "Londrina",
+    "orgao_emissor": "Prefeitura Municipal de Londrina",
+    "numero_ato": "1455",
+    "resumo_contexto": "DECRETO Nº 1455 DE 27 DE NOVEMBRO DE 2026 SÚMULA: Declara de utilidade pública áreas de terras para fins de servidão administrativa, destinadas às obras de implantação de galeria pluvial na Gleba Jacutinga. O PREFEITO DO MUNICÍPIO DE LONDRINA, ESTADO DO PARANÁ, no exercício de suas atribuições legais, em conformidade com o disposto nos artigos 2º, 5º, alíneas \"h\" e \"i\" e 6º do Decreto-Lei nº 3.365 de 1941 e considerando os processos SEI 19.021.146708/2026-33, 19.021.146641/2026-37, …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/4113700/2026-12-17/3b86a8c94ab0aa7901008be64de77574fb60244f.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Drenagem/Hídrico"
+    ],
+    "matriculas": [],
+    "areas": [
+      "1.331,19 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/4113700/2026-12-17/3b86a8c94ab0aa7901008be64de77574fb60244f.txt",
+    "edicao": "5945",
+    "coletado_em": "2026-12-18T23:42:31-03:00"
+  },
+  {
     "id": "7f1e445ddabdd5b6",
     "data_publicacao": "2026-12-17",
     "esfera": "Municipal",
@@ -82,8 +136,8 @@
       "12.310"
     ],
     "areas": [
-      "1.800,00 m²",
       "1.751,56 m²",
+      "1.800,00 m²",
       "993,20 m²"
     ],
     "score": 12,
@@ -92,6 +146,64 @@
     "url_texto": "https://data.queridodiario.ok.org.br/2900801/2026-12-17/0de81f16665799920ac410ecfeddac50fe010f5a.txt",
     "edicao": "3.060",
     "coletado_em": "2026-12-17T23:45:37-03:00"
+  },
+  {
+    "id": "8846b0d8db89e82f",
+    "data_publicacao": "2026-12-17",
+    "esfera": "Municipal",
+    "uf": "PR",
+    "municipio": "Londrina",
+    "orgao_emissor": "Prefeitura Municipal de Londrina",
+    "numero_ato": "1524",
+    "resumo_contexto": "DECRETO Nº 1524 DE 14 DE DEZEMBRO DE 2026 SÚMULA: Declara de Utilidade Pública áreas de terras para fins de instituição de servidão administrativa, destinadas à ampliação do Sistema de Esgotamento Sanitário no Município de Londrina. O PREFEITO DO MUNICÍPIO DE LONDRINA, ESTADO DO PARANÁ, no exercício de suas atribuições legais, considerando o processo SEI nº 19.005.179537/2026-27 e com fulcro nos artigos 2º, 5º, \"e\" e \"h\" e 6º, do Decreto Lei nº 3365 de 21 de junho de 1941, alterado pela Lei nº …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/4113700/2026-12-17/3b86a8c94ab0aa7901008be64de77574fb60244f.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Saneamento"
+    ],
+    "matriculas": [
+      "118.858"
+    ],
+    "areas": [
+      "660,12 m²"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/4113700/2026-12-17/3b86a8c94ab0aa7901008be64de77574fb60244f.txt",
+    "edicao": "5945",
+    "coletado_em": "2026-12-18T23:42:31-03:00"
+  },
+  {
+    "id": "b04fffc6af81b936",
+    "data_publicacao": "2026-12-16",
+    "esfera": "Municipal",
+    "uf": "PR",
+    "municipio": null,
+    "orgao_emissor": "Prefeitura Municipal de Nova Esperança/PR",
+    "numero_ato": "6.802",
+    "resumo_contexto": "DECRETO Nº 6.802, DE 16 DE DEZEMBRO DE 2026 Declara de utilidade pública, para fins de desapropriação, área de terras desti - Prefeitura Municipal de Nova Esperança/PR. DECRETO Nº 6.802, DE 16 DE DEZEMBRO DE 2026 Declara de utilidade pública, para fins de desapropriação, área de terras desti Prefeitura Municipal de Nova Esperança/PR",
+    "url_fonte": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdXhqNVZOV3REVV85RHdZQ00yUUoyYXVheXRWNnlBR21VM0x1LU53TUNGYndjUVZodm5RSUc1Qm9yLWkxLXQ4V0I2cVUxcllfVEhFb1NsTEdrdDNSX2p1UG1Fak5XNEZaLWVickh0VkxuSFNYOWZaZ3NrbFZrWi1rT3M4c2hjUXlYNHc0?oc=5",
+    "tipo_ato": "Notícia oficial",
+    "tags": [
+      "fonte_secundaria",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [],
+    "areas": [],
+    "score": 5,
+    "confianca": "media",
+    "fonte": "google_news_rss",
+    "url_texto": null,
+    "edicao": null,
+    "coletado_em": "2026-12-18T23:43:40-03:00"
   },
   {
     "id": "91906a8e34a3d7a0",
