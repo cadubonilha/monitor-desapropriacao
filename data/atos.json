@@ -54,6 +54,61 @@
     "coletado_em": "2026-12-17T23:45:37-03:00"
   },
   {
+    "id": "611de92c564a536d",
+    "data_publicacao": "2026-12-17",
+    "esfera": "Municipal",
+    "uf": "SC",
+    "municipio": "Florianópolis",
+    "orgao_emissor": "Prefeitura Municipal de Florianópolis",
+    "numero_ato": "30.008",
+    "resumo_contexto": "… n. 3.365, de 1941, relativamente às Áreas 096A e 169A, será contado da expedição deste Decreto, preservados os prazos relativos às áreas anteriormente declaradas de utilidade pública. Art. 5º Este Decreto entra em vigor na data de sua publicação. Florianópolis, aos 17 de dezembro de 2026. TOPAZIO SILVEIRA NETO PREFEITO MUNICIPAL EDUARDO DE SOUZA SECRETÁRIO MUNICIPAL DA CASA CIVIL e.e P ar a co nf er ên ci a, a ce ss e o si te h tt ps :/ /s er vi co s. flo rip a. sc .g ov .b r/ at en di …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/4205407/2026-12-17/ed884b2ecaa02dfc1adb4f127bb50bce831548bb.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [],
+    "areas": [],
+    "score": 7,
+    "confianca": "media",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/4205407/2026-12-17/ed884b2ecaa02dfc1adb4f127bb50bce831548bb.txt",
+    "edicao": "4325",
+    "coletado_em": "2026-12-19T12:06:56-03:00"
+  },
+  {
+    "id": "30fa9c85fc5e0b2e",
+    "data_publicacao": "2026-12-17",
+    "esfera": "Municipal",
+    "uf": "SC",
+    "municipio": "Florianópolis",
+    "orgao_emissor": "Prefeitura Municipal de Florianópolis",
+    "numero_ato": "28.777",
+    "resumo_contexto": "DECRETO N. 28.777, DE 2025, QUE DECLARA DE UTILIDADE PÚBLICA, PARA FINS DE DESAPROPRIAÇÃO, ÁREAS SITUADAS NA RUA DEPUTADO ANTÔNIO EDU VIEIRA, BAIRRO PANTANAL, NECESSÁRIAS À IMPLANTAÇÃO DE CORREDOR VIÁRIO DE TRANSPORTE PÚBLICO, E DÁ OUTRAS PROVIDÊNCIAS O PREFEITO MUNICIPAL DE FLORIANÓPOLIS, no uso das atribuições que lhe conferem os incisos III e XV do art. 74 da Lei Orgânica do Município, com fundamento nos arts. 2º, 5º, alínea “i”, e 6º do Decreto-Lei n. 3.365, de 1941, e considerando o que …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/4205407/2026-12-17/ed884b2ecaa02dfc1adb4f127bb50bce831548bb.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Equipamento público",
+      "Mobilidade/Transporte"
+    ],
+    "matriculas": [],
+    "areas": [
+      "3.160,95 m²",
+      "2.430,29 m²",
+      "69,18 m²"
+    ],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/4205407/2026-12-17/ed884b2ecaa02dfc1adb4f127bb50bce831548bb.txt",
+    "edicao": "4325",
+    "coletado_em": "2026-12-19T12:06:56-03:00"
+  },
+  {
     "id": "45c4118c1f171163",
     "data_publicacao": "2026-12-17",
     "esfera": "Municipal",
