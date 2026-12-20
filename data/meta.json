@@ -1,21 +1,21 @@
 {
   "fontes": {
     "querido_diario": {
-      "executado_em": "2026-12-19T12:06:59-03:00",
+      "executado_em": "2026-12-19T23:29:42-03:00",
       "periodo": "2026-12-15 a 2026-12-19",
       "modo": "indexacao",
       "consultas_ok": 5,
       "consultas_total": 5,
-      "diarios_candidatos": 22,
-      "textos_integrais_baixados": 22,
-      "atos_extraidos": 13,
+      "diarios_candidatos": 26,
+      "textos_integrais_baixados": 26,
+      "atos_extraidos": 15,
       "novos": 2,
-      "atualizados": 1,
+      "atualizados": 2,
       "erros": [],
-      "base_api": "https://api.queridodiario.org.br"
+      "base_api": "https://queridodiario.ok.org.br/api"
     },
     "dou": {
-      "executado_em": "2026-12-19T12:30:57-03:00",
+      "executado_em": "2026-12-19T23:29:47-03:00",
       "periodo": "2026-12-17 a 2026-12-19",
       "modo": "leitura",
       "materias_analisadas": 0,
@@ -23,13 +23,13 @@
       "novos": 0,
       "atualizados": 0,
       "erros": [
-        "leitura 2026-12-17 do1: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-        "leitura 2026-12-18 do1: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-        "leitura 2026-12-19 do1: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        "leitura 2026-12-17 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
+        "leitura 2026-12-18 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
+        "leitura 2026-12-19 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)"
       ]
     },
     "dioe_pr": {
-      "executado_em": "2026-12-19T12:31:02-03:00",
+      "executado_em": "2026-12-19T23:29:52-03:00",
       "periodo": "2026-12-15 a 2026-12-19",
       "consultas_ok": 4,
       "consultas_total": 4,
@@ -40,7 +40,7 @@
       "erros": []
     },
     "google_news_rss": {
-      "executado_em": "2026-12-19T12:32:21-03:00",
+      "executado_em": "2026-12-19T23:31:11-03:00",
       "periodo": "2026-12-16 a 2026-12-19",
       "ufs_consultadas": 27,
       "consultas_ok": 27,
@@ -50,6 +50,6 @@
       "erros": []
     }
   },
-  "ultima_execucao": "2026-12-19T12:32:21-03:00",
-  "total_atos": 410
+  "ultima_execucao": "2026-12-19T23:31:11-03:00",
+  "total_atos": 412
 }
