@@ -1,36 +1,38 @@
 {
   "fontes": {
     "querido_diario": {
-      "executado_em": "2026-12-19T23:29:42-03:00",
-      "periodo": "2026-12-15 a 2026-12-19",
+      "executado_em": "2026-12-20T12:29:35-03:00",
+      "periodo": "2026-12-16 a 2026-12-20",
       "modo": "indexacao",
-      "consultas_ok": 5,
+      "consultas_ok": 4,
       "consultas_total": 5,
-      "diarios_candidatos": 26,
-      "textos_integrais_baixados": 26,
-      "atos_extraidos": 15,
-      "novos": 2,
-      "atualizados": 2,
-      "erros": [],
-      "base_api": "https://queridodiario.ok.org.br/api"
+      "diarios_candidatos": 24,
+      "textos_integrais_baixados": 24,
+      "atos_extraidos": 14,
+      "novos": 0,
+      "atualizados": 3,
+      "erros": [
+        "consulta falhou: (\"interesse social\") + (desapropria* | expropria*) (offset 0)"
+      ],
+      "base_api": "https://api.queridodiario.org.br"
     },
     "dou": {
-      "executado_em": "2026-12-19T23:29:47-03:00",
-      "periodo": "2026-12-17 a 2026-12-19",
+      "executado_em": "2026-12-20T12:29:40-03:00",
+      "periodo": "2026-12-18 a 2026-12-20",
       "modo": "leitura",
       "materias_analisadas": 0,
       "atos_extraidos": 0,
       "novos": 0,
       "atualizados": 0,
       "erros": [
-        "leitura 2026-12-17 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
         "leitura 2026-12-18 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
-        "leitura 2026-12-19 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)"
+        "leitura 2026-12-19 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
+        "leitura 2026-12-20 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)"
       ]
     },
     "dioe_pr": {
-      "executado_em": "2026-12-19T23:29:52-03:00",
-      "periodo": "2026-12-15 a 2026-12-19",
+      "executado_em": "2026-12-20T12:29:45-03:00",
+      "periodo": "2026-12-16 a 2026-12-20",
       "consultas_ok": 4,
       "consultas_total": 4,
       "paginas_analisadas": 1,
@@ -40,8 +42,8 @@
       "erros": []
     },
     "google_news_rss": {
-      "executado_em": "2026-12-19T23:31:11-03:00",
-      "periodo": "2026-12-16 a 2026-12-19",
+      "executado_em": "2026-12-20T12:31:04-03:00",
+      "periodo": "2026-12-17 a 2026-12-20",
       "ufs_consultadas": 27,
       "consultas_ok": 27,
       "atos_extraidos": 1,
@@ -50,6 +52,6 @@
       "erros": []
     }
   },
-  "ultima_execucao": "2026-12-19T23:31:11-03:00",
+  "ultima_execucao": "2026-12-20T12:31:04-03:00",
   "total_atos": 412
 }
