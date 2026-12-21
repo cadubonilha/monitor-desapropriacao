@@ -84,6 +84,36 @@
     "coletado_em": "2026-12-19T23:29:32-03:00"
   },
   {
+    "id": "7eec54dfe7d9d80b",
+    "data_publicacao": "2026-12-18",
+    "esfera": "Municipal",
+    "uf": "MS",
+    "municipio": "Campo Grande",
+    "orgao_emissor": "Prefeitura Municipal de Campo Grande",
+    "numero_ato": "16.859",
+    "resumo_contexto": "DECRETO n. 16.859, DE 17 DE DEZEMBRO DE 2026. Declara de Utilidade Pública, para fins de Desapropriação, áreas nas adjacências do Bairro São Conrado, em complemento ao Decreto n. 16.828, de 27 de novembro de 2026. ADRIANE BARBOSA NOGUEIRA LOPES, Prefeita Municipal de Campo Grande, Capital do Estado de Mato Grosso do Sul, no uso das atribuições que lhe conferem os arts. 8º, inciso VIII, e 67, inciso XX, da Lei Orgânica do Município, de 4 de abril de 1990, e com fundamento nos arts. 5º, alínea …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/5002704/2026-12-18/288c4c35f1bcd76412e34a953992576fd01a5ebe.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [
+      "64.054",
+      "28.536"
+    ],
+    "areas": [
+      "82.415,025 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/5002704/2026-12-18/288c4c35f1bcd76412e34a953992576fd01a5ebe.txt",
+    "edicao": "8576",
+    "coletado_em": "2026-12-20T23:49:33-03:00"
+  },
+  {
     "id": "284fbd4410e12acb",
     "data_publicacao": "2026-12-17",
     "esfera": "Municipal",
