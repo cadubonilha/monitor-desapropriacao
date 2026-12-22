@@ -1,5 +1,31 @@
 [
   {
+    "id": "fc5056ab267753e1",
+    "data_publicacao": "2026-12-21",
+    "esfera": "Municipal",
+    "uf": "BA",
+    "municipio": "Mucuri",
+    "orgao_emissor": "Prefeitura Municipal de Mucuri",
+    "numero_ato": "2948/2026",
+    "resumo_contexto": "DECRETO Nº.: 2948/2026, DE 18 DE DEZEMBRO DE 2026. “DECLARA DE INTERESSE SOCIAL, IMOVÉL A QUE SE DESTINA, PARA FINS DE DESAPROPRIAÇÃO, NOS TERMOS DO DECRETO-LEI Nº 4132 DE 10 DE OUTUBRO DE 1962.” O PREFEITO MUNICIPAL DE MUCURI, ESTADO DA BAHIA, no uso de suas atribuições legais, e nos termos do disposto no Art.26, I, “e” da Lei Orgânica Municipal – LOM, e Art. 2º inciso VIII do decreto Lei Nº 4132 de 10 de Outubro de 1962 e dispositivos do Decreto 3365/41. DECRETA: Art. 1º - Fica declarado de …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2922003/2026-12-21/e49e470d513eb0b77dfb778e11f100cbb5db9d42.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "interesse_social"
+    ],
+    "finalidades": [],
+    "matriculas": [],
+    "areas": [
+      "1.200 m²"
+    ],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2922003/2026-12-21/e49e470d513eb0b77dfb778e11f100cbb5db9d42.txt",
+    "edicao": "4.574",
+    "coletado_em": "2026-12-22T14:10:34-03:00"
+  },
+  {
     "id": "180592da7695bcc9",
     "data_publicacao": "2026-12-18",
     "esfera": "Estadual",
