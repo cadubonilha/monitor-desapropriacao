@@ -1,5 +1,147 @@
 [
   {
+    "id": "6268ff21a30b6314",
+    "data_publicacao": "2026-12-23",
+    "esfera": "Federal",
+    "uf": "MG",
+    "municipio": null,
+    "orgao_emissor": "ANEEL",
+    "numero_ato": "4.901",
+    "resumo_contexto": "DESPACHO Nº 4.901, DE 18 DE DEZEMBRO DE 2026 Processo nº: 48500.036907/2026-40. Interessado: Cemig Distribuição S.A., CNPJ nº 06.981.180/0001-16. Decisão: declarar de utilidade pública, para instituição de servidão administrativa, em favor do Interessado, a área de terra necessária à passagem da LD 138 kV Louis Dreyfus - Santa Vitória 3, localizada no estado de Minas Gerais. A íntegra deste Despacho (e seu anexo) consta dos autos e estará disponível em https://legislacao.aneel.gov.br. PAOLA …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/despacho-n-4.901-de-18-de-dezembro-de-2026-752352004",
+    "tipo_ato": "Despacho",
+    "tags": [
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [],
+    "areas": [],
+    "score": 5,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "241",
+    "coletado_em": "2026-12-23T13:54:15-03:00"
+  },
+  {
+    "id": "bae76de405264dbd",
+    "data_publicacao": "2026-12-23",
+    "esfera": "Federal",
+    "uf": "MG",
+    "municipio": "Capelinha",
+    "orgao_emissor": "ANEEL",
+    "numero_ato": "4.907",
+    "resumo_contexto": "… DE 21 DE DEZEMBRO DE 2026 Processo nº: 48500.034728/2026-78. Interessada: Grande Sertão II Transmissora de Energia S.A., CNPJ nº 50.232.311/0001-54. Objeto: Declarar de utilidade pública, para instituição de servidão administrativa, em favor da interessada, as áreas de terra que perfazem uma superfície de aproximadamente 9.198,36, 10.946,87 e 57.578,98 metros quadrados necessárias à implantação de estradas de acesso à Linha de Transmissão 500 kV São João do Paraíso - Capelinha 3 C1, …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/despacho-n-4.907-de-21-de-dezembro-de-2026-752370024",
+    "tipo_ato": "Despacho",
+    "tags": [
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Energia",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [
+      "57.578,98 m²"
+    ],
+    "score": 6,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "241",
+    "coletado_em": "2026-12-23T13:54:19-03:00"
+  },
+  {
+    "id": "e4f313720bf8b283",
+    "data_publicacao": "2026-12-23",
+    "esfera": "Federal",
+    "uf": "MG",
+    "municipio": "Capelinha",
+    "orgao_emissor": "ANEEL",
+    "numero_ato": "4.912",
+    "resumo_contexto": "… DE 21 DE DEZEMBRO DE 2026 Processo nº: 48500.034730/2026-47. Interessada: Grande Sertão II Transmissora de Energia S.A., CNPJ nº 50.232.311/0001-54. Objeto: Declarar de utilidade pública, para instituição de servidão administrativa, em favor da interessada, vinte áreas de terra que totalizam aproximadamente 148.587,55 metros quadrados necessárias à implantação de 20 (vinte) estradas de acesso à Linha de Transmissão 500 kV Capelinha 3 - Itabira 5 C1, localizadas nos municípios de Capelinha, …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/despacho-n-4.912-de-21-de-dezembro-de-2026-752283022",
+    "tipo_ato": "Despacho",
+    "tags": [
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Energia",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [
+      "148.587,55 m²"
+    ],
+    "score": 6,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "241",
+    "coletado_em": "2026-12-23T13:54:17-03:00"
+  },
+  {
+    "id": "4278164c690b4194",
+    "data_publicacao": "2026-12-23",
+    "esfera": "Federal",
+    "uf": "GO",
+    "municipio": "São Carlos",
+    "orgao_emissor": "ANP",
+    "numero_ato": "1.013",
+    "resumo_contexto": "RESOLUÇÃO ANP Nº 1.013, DE 22 DE DEZEMBRO DE 2026 Declara de utilidade pública, para fins de desapropriação total ou parcial, ou instituição de servidão administrativa, em favor da TRANSPORTADORA DE GÁS DO BRASIL CENTRAL S.A.  TGBC, ou de sociedade por ela controlada, direta ou indiretamente, os imóveis constituídos de terras e benfeitorias, necessários à construção do GASODUTO DO BRASIL CENTRAL, e dá outras providências. A DIRETORIA DA AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/resolucao-anp-n-1.013-de-22-de-dezembro-de-2026-752379085",
+    "tipo_ato": "Resolução",
+    "tags": [
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Energia",
+      "Mobilidade/Transporte"
+    ],
+    "matriculas": [],
+    "areas": [
+      "17.847.246,58 m²",
+      "17.731.034,89 m²",
+      "116.211,69 m²"
+    ],
+    "score": 9,
+    "confianca": "alta",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "241",
+    "coletado_em": "2026-12-23T13:54:22-03:00"
+  },
+  {
+    "id": "7b086d39a7add952",
+    "data_publicacao": "2026-12-21",
+    "esfera": "Federal",
+    "uf": "PR",
+    "municipio": null,
+    "orgao_emissor": "ANEEL",
+    "numero_ato": "4.814",
+    "resumo_contexto": "… DE 15 DE DEZEMBRO DE 2026 Processo nº: 48500.033960/2026-99. Interessado: Itaguagé Energia Hidrelétrica SPE Ltda., CNPJ sob o nº 42.131.277/0001-01. Decisão: declarar de utilidade pública, para instituição de servidão administrativa, em favor do Interessado, a área de terra necessária à passagem da LT 34,5 kV PCH Itaguajé - SE Colorado, localizada no estado do Paraná. A íntegra deste Despacho (e seu anexo) consta dos autos e estará disponível em https://legislacao.aneel.gov.br. PAOLA BEMBOM …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/despacho-n-4.814-de-15-de-dezembro-de-2026-751717505",
+    "tipo_ato": "Despacho",
+    "tags": [
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [],
+    "areas": [],
+    "score": 5,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "239",
+    "coletado_em": "2026-12-23T13:54:07-03:00"
+  },
+  {
     "id": "fc5056ab267753e1",
     "data_publicacao": "2026-12-21",
     "esfera": "Municipal",
