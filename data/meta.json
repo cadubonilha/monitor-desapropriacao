@@ -1,38 +1,40 @@
 {
   "fontes": {
     "querido_diario": {
-      "executado_em": "2026-12-22T14:10:41-03:00",
-      "periodo": "2026-12-18 a 2026-12-22",
+      "executado_em": "2026-12-23T00:55:56-03:00",
+      "periodo": "2026-12-19 a 2026-12-23",
       "modo": "indexacao",
-      "consultas_ok": 4,
+      "consultas_ok": 2,
       "consultas_total": 5,
-      "diarios_candidatos": 16,
-      "textos_integrais_baixados": 16,
-      "atos_extraidos": 12,
+      "diarios_candidatos": 12,
+      "textos_integrais_baixados": 12,
+      "atos_extraidos": 7,
       "novos": 1,
-      "atualizados": 3,
+      "atualizados": 2,
       "erros": [
-        "consulta falhou: (\"servidão administrativa\" | \"servidao administrativa\") + decreto (offset 0)"
+        "consulta falhou: (\"utilidade pública\" | \"utilidade publica\") + (desapropria* | expropria*) (offset 0)",
+        "consulta falhou: (\"interesse social\") + (desapropria* | expropria*) (offset 0)",
+        "consulta falhou: (\"necessidade pública\" | \"necessidade publica\") + (desapropria* | expropria*) (offset 0)"
       ],
-      "base_api": "https://queridodiario.ok.org.br/api"
+      "base_api": "https://api.queridodiario.org.br"
     },
     "dou": {
-      "executado_em": "2026-12-22T14:10:46-03:00",
-      "periodo": "2026-12-20 a 2026-12-22",
+      "executado_em": "2026-12-23T01:19:55-03:00",
+      "periodo": "2026-12-21 a 2026-12-23",
       "modo": "leitura",
       "materias_analisadas": 0,
       "atos_extraidos": 0,
       "novos": 0,
       "atualizados": 0,
       "erros": [
-        "leitura 2026-12-20 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
-        "leitura 2026-12-21 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)",
-        "leitura 2026-12-22 do1: bloco <script id='params'> ausente (layout do in.gov.br mudou?)"
+        "leitura 2026-12-21 do1: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+        "leitura 2026-12-22 do1: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+        "leitura 2026-12-23 do1: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
       ]
     },
     "dioe_pr": {
-      "executado_em": "2026-12-22T14:10:51-03:00",
-      "periodo": "2026-12-18 a 2026-12-22",
+      "executado_em": "2026-12-23T01:20:00-03:00",
+      "periodo": "2026-12-19 a 2026-12-23",
       "consultas_ok": 4,
       "consultas_total": 4,
       "paginas_analisadas": 0,
@@ -42,8 +44,8 @@
       "erros": []
     },
     "google_news_rss": {
-      "executado_em": "2026-12-22T14:12:09-03:00",
-      "periodo": "2026-12-19 a 2026-12-22",
+      "executado_em": "2026-12-23T01:21:19-03:00",
+      "periodo": "2026-12-20 a 2026-12-23",
       "ufs_consultadas": 27,
       "consultas_ok": 27,
       "atos_extraidos": 0,
@@ -52,6 +54,6 @@
       "erros": []
     }
   },
-  "ultima_execucao": "2026-12-22T14:12:09-03:00",
-  "total_atos": 414
+  "ultima_execucao": "2026-12-23T01:21:19-03:00",
+  "total_atos": 415
 }
