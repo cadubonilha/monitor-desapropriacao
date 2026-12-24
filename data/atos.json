@@ -105,9 +105,9 @@
     ],
     "matriculas": [],
     "areas": [
-      "17.847.246,58 m²",
+      "116.211,69 m²",
       "17.731.034,89 m²",
-      "116.211,69 m²"
+      "17.847.246,58 m²"
     ],
     "score": 9,
     "confianca": "alta",
@@ -115,6 +115,224 @@
     "url_texto": null,
     "edicao": "241",
     "coletado_em": "2026-12-23T13:54:22-03:00"
+  },
+  {
+    "id": "e65cf42a66d2b66f",
+    "data_publicacao": "2026-12-22",
+    "esfera": "Federal",
+    "uf": "GO",
+    "municipio": "Davinópolis",
+    "orgao_emissor": "ANEEL",
+    "numero_ato": "16.877",
+    "resumo_contexto": "RESOLUÇÃO AUTORIZATIVA Nº 16.877, DE 16 DE DEZEMBRO DE 2026 O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, com base no art. 16, IV, do Regimento Interno da ANEEL, resolve: Processo nº 48500.015211/2026-80. Interessado: PCH São Bento SPE Ltda. Objeto: Declarar de utilidade pública áreas necessárias à implantação da PCH São Bento, CEG nº PCH.PH.GO.035499-6.01, localizadas no município de Davinópolis, no estado de Goiás. A íntegra desta Resolução consta dos autos e encontra-se …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/resolucao-autorizativa-n-16.877-de-16-de-dezembro-de-2026-752144098",
+    "tipo_ato": "Resolução",
+    "tags": [
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Energia"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 5,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "240",
+    "coletado_em": "2026-12-24T00:51:22-03:00"
+  },
+  {
+    "id": "f082a00c11d200ad",
+    "data_publicacao": "2026-12-22",
+    "esfera": "Federal",
+    "uf": "SP",
+    "municipio": "Santa Isabel",
+    "orgao_emissor": "ANEEL",
+    "numero_ato": "4.874",
+    "resumo_contexto": "… DE 17 DE DEZEMBRO DE 2026 Processo nº: 48500.036392/2026-88. Interessado: Axia Energia Vale do Paraíba Transmissora S.A., CNPJ nº 68.653.154/0001-16. Decisão: Declarar de utilidade pública, para instituição de servidão administrativa, em favor da interessada, a área necessária à implantação do seccionamento da Linha de Transmissão 230 kV São José dos Campos - Mogi das Cruzes na Subestação Dom Pedro I, em circuito duplo, com aproximadamente 9,731 km de extensão, nos municípios de Santa Isabel e …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/despacho-n-4.874-de-17-de-dezembro-de-2026-751668028",
+    "tipo_ato": "Despacho",
+    "tags": [
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Energia"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 5,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "240",
+    "coletado_em": "2026-12-24T00:51:18-03:00"
+  },
+  {
+    "id": "aee11b3b8c4e4994",
+    "data_publicacao": "2026-12-22",
+    "esfera": "Federal",
+    "uf": "SP",
+    "municipio": "Santa Isabel",
+    "orgao_emissor": "ANEEL",
+    "numero_ato": "4.877",
+    "resumo_contexto": "… DE 18 DE DEZEMBRO DE 2026 Processo nº: 48500.036529/2026-02. Interessado: Axia Energia Vale do Paraíba Transmissora S.A., CNPJ nº 68.653.154/0001-16. Decisão: Declarar de utilidade pública, para instituição de servidão administrativa, em favor da interessada, a área de terra de 30 metros de largura, necessária à implantação do seccionamento das Linhas de Transmissão 88 kV Mairiporã - Jaguari C1/C2 na Subestação Dom Pedro I, em circuito duplo, com aproximadamente 2,638 km de extensão, no …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/despacho-n-4.877-de-18-de-dezembro-de-2026-752000288",
+    "tipo_ato": "Despacho",
+    "tags": [
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Energia"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 5,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "240",
+    "coletado_em": "2026-12-24T00:51:08-03:00"
+  },
+  {
+    "id": "169b5e231526f236",
+    "data_publicacao": "2026-12-22",
+    "esfera": "Federal",
+    "uf": "RJ",
+    "municipio": "São João da Barra",
+    "orgao_emissor": "ANEEL",
+    "numero_ato": "4.882",
+    "resumo_contexto": "DESPACHO Nº 4.882, DE 18 DE DEZEMBRO DE 2026 Processo nº: 48500.034527/2026-71. Interessada: Transmissora Brasrio S.A., CNPJ nº 54.948.932/0001-90. Objeto: Declarar de utilidade pública, para instituição de servidão administrativa, em favor da interessada, a área de terra de 55 metros de largura necessária à passagem de trecho da Linha de Transmissão GNA II - Campos II, circuito duplo, 500 kV, com aproximadamente 2,05 km de extensão, que interligará as torres 1/3 e 0/1 da própria LT 500 kV GNA …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/despacho-n-4.882-de-18-de-dezembro-de-2026-752145134",
+    "tipo_ato": "Despacho",
+    "tags": [
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Energia"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 5,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "240",
+    "coletado_em": "2026-12-24T00:51:10-03:00"
+  },
+  {
+    "id": "576b01005b4d7b7b",
+    "data_publicacao": "2026-12-22",
+    "esfera": "Federal",
+    "uf": "RJ",
+    "municipio": "São João da Barra",
+    "orgao_emissor": "ANEEL",
+    "numero_ato": "4.883",
+    "resumo_contexto": "DESPACHO Nº 4.883, DE 18 DE DEZEMBRO DE 2026 Processo nº: 48500.034527/2026-71. Interessada: Transmissora Brasrio S.A., CNPJ nº 54.948.932/0001-90. Objeto: Declarar de utilidade pública, para instituição de servidão administrativa, em favor da interessada, a área de terra de 55 metros de largura necessária à passagem de trecho da Linha de Transmissão GNA I - Porto do Açu, circuito duplo, 345 kV, com aproximadamente 450 metros de extensão, que interligará as torres 0/1 e 0/3 da LT 345 kV Porto …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/despacho-n-4.883-de-18-de-dezembro-de-2026-752145210",
+    "tipo_ato": "Despacho",
+    "tags": [
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Energia"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 5,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "240",
+    "coletado_em": "2026-12-24T00:51:20-03:00"
+  },
+  {
+    "id": "58da3b11faa285ad",
+    "data_publicacao": "2026-12-22",
+    "esfera": "Federal",
+    "uf": "MA",
+    "municipio": null,
+    "orgao_emissor": "ANEEL",
+    "numero_ato": "16.873",
+    "resumo_contexto": "… da ANEEL, resolve: Processo nº: 48500.033356/2026-62. Interessado: Equatorial Maranhão Distribuidora de Energia S.A., CNPJ nº 06.272.793/0001-84. Objeto: Declarar de utilidade pública, para desapropriação, em favor da interessada, a área de terra necessária à implantação da Subestação 69 kV Igarapé do Meio, localizada no estado do Maranhão. A íntegra desta Resolução consta dos autos e encontra-se disponível em https://legislacao.aneel.gov.br. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/resolucao-autorizativa-n-16.873-de-16-de-dezembro-de-2026-751658126",
+    "tipo_ato": "Resolução",
+    "tags": [
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Energia"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 6,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "240",
+    "coletado_em": "2026-12-24T00:51:16-03:00"
+  },
+  {
+    "id": "307db5b73214a275",
+    "data_publicacao": "2026-12-22",
+    "esfera": "Federal",
+    "uf": "PE",
+    "municipio": null,
+    "orgao_emissor": "ANEEL",
+    "numero_ato": "16.878",
+    "resumo_contexto": "… resolve: Processo nº: 48500.034238/2026-71. Interessado: Companhia Energética de Pernambuco - Neoenergia Pernambuco, CNPJ nº 10.835.932/0001-08. Objeto: Declarar de utilidade pública, para desapropriação, em favor do Interessado, a área de terra necessária à implantação da Subestação 69/13,8 kV Distrito Industrial Caruaru, localizada no estado de Pernambuco. A íntegra desta Resolução consta dos autos e encontra-se disponível em https://legislacao.aneel.gov.br. SANDOVAL DE ARAÚJO FEITOSA …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/resolucao-autorizativa-n-16.878-de-16-de-dezembro-de-2026-751658207",
+    "tipo_ato": "Resolução",
+    "tags": [
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Energia",
+      "Industrial/Econômico"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 6,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "240",
+    "coletado_em": "2026-12-24T00:51:12-03:00"
+  },
+  {
+    "id": "96c60a9a8043c7c6",
+    "data_publicacao": "2026-12-22",
+    "esfera": "Federal",
+    "uf": "SC",
+    "municipio": "Abelardo Luz",
+    "orgao_emissor": "ANEEL",
+    "numero_ato": "16.796",
+    "resumo_contexto": "Resolução Autorizativa nº 16.796, de 29 de 2026, constante no Processo n° 48500.015321/2026-41, publicada no DOU nº 191, de 08 de outubro de 2026, seção 1, página 43; onde se lê: Art. 1º Declarar de utilidade pública, para fins de desapropriação e instituição de servidão administrativa, em favor da Aparecida Geração de Energia Elétrica SPE Ltda, inscrita no CNPJ/MF sob o nº 36.282.940/0001-68, com sede na Estrada da Produção, s/n, km 32, anexo Fazenda Prainha km 3 estrada municipal FPA, no …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/retificacao-752000128",
+    "tipo_ato": "Retificação",
+    "tags": [
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Energia",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [
+      "20,3854 ha",
+      "7,3717 ha"
+    ],
+    "score": 9,
+    "confianca": "alta",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "240",
+    "coletado_em": "2026-12-24T00:51:06-03:00"
   },
   {
     "id": "7b086d39a7add952",
@@ -140,6 +358,33 @@
     "url_texto": null,
     "edicao": "239",
     "coletado_em": "2026-12-23T13:54:07-03:00"
+  },
+  {
+    "id": "d554c57670bbab95",
+    "data_publicacao": "2026-12-21",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Águas de São Pedro",
+    "orgao_emissor": "Prefeitura Municipal de Águas de São Pedro",
+    "numero_ato": "6.182",
+    "resumo_contexto": "Decreto Municipal nº 6.182, de 3 de julho de 2024 Declara de utilidade pública, para fins de desapropriação e/ou instituição de servidão, imóveis necessários à SABESP. Decreto Municipal nº 6.262, de novembro de 2024 Fixa o valor da Taxa de Serviço de Coleta, Remoção, Transporte e Destinação Final de Resíduos Sólidos Urbanos – TSRSU para o exercício de 2025. Decreto Municipal nº 6.511, de 9 de março de 2021 Nomeia novos membros do Conselho Municipal de Saneamento Básico – CMSB, revogando o …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3500600/2026-12-21/a7a0492b5e2b6cc06bee1066a192d0ba9401a2e0.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Saneamento"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 8,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3500600/2026-12-21/a7a0492b5e2b6cc06bee1066a192d0ba9401a2e0.txt",
+    "edicao": "1536",
+    "coletado_em": "2026-12-24T00:51:02-03:00"
   },
   {
     "id": "fc5056ab267753e1",
