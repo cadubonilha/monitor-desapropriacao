@@ -1,5 +1,32 @@
 [
   {
+    "id": "61d39728d1f062c1",
+    "data_publicacao": "2026-12-24",
+    "esfera": "Federal",
+    "uf": "PR",
+    "municipio": "Apucarana",
+    "orgao_emissor": "ANTT",
+    "numero_ato": "2.197",
+    "resumo_contexto": "… com o Art. 6º, X, da Resolução ANTT nº 5.818, de 03 de maio de 2018 e fundamentado no que consta do Processo nº 50500.071121/2026-11, decide: Art. 1º Declarar de utilidade pública, para fins de desapropriação e afetação a fins rodoviários em favor da União, os bens imóveis delimitados pelas poligonais descritas no Anexo desta Decisão, necessários à execução das obras da duplicação na PR-170, do km 108+360 ao km 120+001 no município de Apucarana/PR conforme informações de …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/decisao-surod-n-2.197-de-15-de-dezembro-de-2026-752646080",
+    "tipo_ato": "Decisão",
+    "tags": [
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Equipamento público",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 7,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "242",
+    "coletado_em": "2026-12-24T13:41:02-03:00"
+  },
+  {
     "id": "6268ff21a30b6314",
     "data_publicacao": "2026-12-23",
     "esfera": "Federal",
