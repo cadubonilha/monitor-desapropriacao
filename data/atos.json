@@ -52,6 +52,31 @@
     "coletado_em": "2026-12-23T13:54:15-03:00"
   },
   {
+    "id": "2e601426a4745e54",
+    "data_publicacao": "2026-12-23",
+    "esfera": "Municipal",
+    "uf": "MS",
+    "municipio": "Campo Grande",
+    "orgao_emissor": "Prefeitura Municipal de Campo Grande",
+    "numero_ato": null,
+    "resumo_contexto": "… pelo parceiro público quando estabelecido no contrato. Parágrafo único. No caso do disposto no inciso VII deste artigo, compete ao Poder Público Municipal declarar de utilidade pública a área ou o bem que, por suas características, seja apropriado ao desenvolvimento de atividades inerentes, acessórias ou complementares ao objeto do contrato, bem como à implementação de objetos associados, podendo promover as requisições e as desapropriações diretamente ou mediante a delegação de poderes ao …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/5002704/2026-12-23/4944d9ffb9e9d7ac30ab844c4be2d64fdf8a8130.pdf",
+    "tipo_ato": "Não identificado",
+    "tags": [
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [],
+    "areas": [],
+    "score": 5,
+    "confianca": "media",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/5002704/2026-12-23/4944d9ffb9e9d7ac30ab844c4be2d64fdf8a8130.txt",
+    "edicao": "8581",
+    "coletado_em": "2026-12-25T13:47:19-03:00"
+  },
+  {
     "id": "bae76de405264dbd",
     "data_publicacao": "2026-12-23",
     "esfera": "Federal",
@@ -142,6 +167,103 @@
     "url_texto": null,
     "edicao": "241",
     "coletado_em": "2026-12-23T13:54:22-03:00"
+  },
+  {
+    "id": "0e1cf9eacf08ff35",
+    "data_publicacao": "2026-12-23",
+    "esfera": "Municipal",
+    "uf": "MG",
+    "municipio": "Uberaba",
+    "orgao_emissor": "Prefeitura Municipal de Uberaba",
+    "numero_ato": "3.056",
+    "resumo_contexto": "DECRETO Nº 3.056, DE 23 DE DEZEMBRO DE 2026 Declara de utilidade pública, para fins dedesapropriação amigável ou judicial, a área quemenciona e dá outras providências. A PREFEITA MUNICIPAL DE UBERABA, Estado de Minas Gerais, no uso das atribuições que lhe confere o inciso VII, do artigo 88, da Lei Orgânica do Município e, em conformidade com o artigo 9º inciso XI e 167, inciso IX, ambos da Lei Orgânica do Município de Uberaba, com o art. 5°, XXIV da Constituição Federal, com a Lei Federal nº …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3170107/2026-12-23/aa479e7617dde9359fd4d272a6f03c403b53c53e.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Lazer/Ambiental"
+    ],
+    "matriculas": [
+      "26.064"
+    ],
+    "areas": [],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3170107/2026-12-23/aa479e7617dde9359fd4d272a6f03c403b53c53e.txt",
+    "edicao": "3078",
+    "coletado_em": "2026-12-25T13:47:19-03:00"
+  },
+  {
+    "id": "92b9fc9e86a361df",
+    "data_publicacao": "2026-12-23",
+    "esfera": "Municipal",
+    "uf": "MG",
+    "municipio": "Contagem",
+    "orgao_emissor": "Prefeitura Municipal de Contagem",
+    "numero_ato": "2.183",
+    "resumo_contexto": "DECRETO Nº 2.183, DE 23 DE DEZEMBRO DE 2026. Declara de utilidade pública, para fins de constituição de servidão, faixa de terreno que menciona, para a implantação do sistema de esgotamento sanitário pela Com- panhia de Saneamento de Minas Gerais – COPASA. O PREFEITO DO MUNICÍPIO DE CONTAGEM, no exercício da atribuição legal que lhe confere o inciso VII do art. 92 da Lei Orgânica do Município e, em especial, o art. 6º do Decreto-Lei Federal nº 3.365, de 21 de junho de 1941, e o decreto nº 845, …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3118601/2026-12-23/1bdb1ba498d73b1834bf4d2142e19cbde957204a.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Saneamento"
+    ],
+    "matriculas": [
+      "80.431",
+      "59.793"
+    ],
+    "areas": [
+      "536,04 m²"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3118601/2026-12-23/1bdb1ba498d73b1834bf4d2142e19cbde957204a.txt",
+    "edicao": "6438",
+    "coletado_em": "2026-12-25T13:47:20-03:00"
+  },
+  {
+    "id": "8d1e407232f54528",
+    "data_publicacao": "2026-12-23",
+    "esfera": "Municipal",
+    "uf": "MG",
+    "municipio": "Contagem",
+    "orgao_emissor": "Prefeitura Municipal de Contagem",
+    "numero_ato": "2.184",
+    "resumo_contexto": "DECRETO Nº 2.184, DE 23 DE DEZEMBRO DE 2026. Declara de utilidade pública, para fins de constituição de servidão, faixa de terreno que menciona, para a implantação do Sistema de Esgotamento Sanitário pela Com- panhia de Saneamento de Minas Gerais – COPASA. O PREFEITO DO MUNICÍPIO DE CONTAGEM, no exercício da atribuição legal que lhe confere o inciso VII do art. 92 da Lei Orgânica do Município e, em especial, o art. 6º do Decreto-Lei Federal nº 3.365, de 21 de junho de 1941, e o decreto nº 845, …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3118601/2026-12-23/1bdb1ba498d73b1834bf4d2142e19cbde957204a.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Mobilidade/Transporte",
+      "Saneamento"
+    ],
+    "matriculas": [
+      "9.355"
+    ],
+    "areas": [
+      "95,88 m²"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3118601/2026-12-23/1bdb1ba498d73b1834bf4d2142e19cbde957204a.txt",
+    "edicao": "6438",
+    "coletado_em": "2026-12-25T13:47:20-03:00"
   },
   {
     "id": "e65cf42a66d2b66f",
