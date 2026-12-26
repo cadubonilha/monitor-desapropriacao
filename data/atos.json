@@ -198,6 +198,39 @@
     "coletado_em": "2026-12-25T13:47:19-03:00"
   },
   {
+    "id": "bc5dd57fe033a186",
+    "data_publicacao": "2026-12-23",
+    "esfera": "Municipal",
+    "uf": "RS",
+    "municipio": "Dois Irmãos",
+    "orgao_emissor": "Prefeitura Municipal de Dois Irmãos",
+    "numero_ato": "4868/2026",
+    "resumo_contexto": "Decreto 4868/2026, de 21/12/2026 DECLARA DE UTILIDADE PÚBLICA PARA FINS DE DESAPROPRIAÇÃO O IMÓVEL OBJETO DA MATRÍCULA Nº 14.816, DE PROPRIEDADE DE MARIO SEBASTIANO PETRY E JULIETA GAIESKI PETRY. JERRI ADRIANI MENEGHETTI, Prefeito Municipal de Dois Irmãos, RS, no uso das atribuições que me conferem o artigo 82, inciso XII, da Lei Orgânica Municipal e das disposições da Constituição da República Federativa do Brasil, CONSIDERANDO a necessidade de aquisição da área para a regularização, a …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/4306403/2026-12-23/93f333653e206bbcbdee55abde400e258e155553.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "matricula",
+      "urgencia",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Drenagem/Hídrico",
+      "Lazer/Ambiental"
+    ],
+    "matriculas": [
+      "14.816"
+    ],
+    "areas": [
+      "2.376,00 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/4306403/2026-12-23/93f333653e206bbcbdee55abde400e258e155553.txt",
+    "edicao": "1447",
+    "coletado_em": "2026-12-26T00:25:26-03:00"
+  },
+  {
     "id": "92b9fc9e86a361df",
     "data_publicacao": "2026-12-23",
     "esfera": "Municipal",
@@ -218,8 +251,8 @@
       "Saneamento"
     ],
     "matriculas": [
-      "80.431",
-      "59.793"
+      "59.793",
+      "80.431"
     ],
     "areas": [
       "536,04 m²"
