@@ -1,5 +1,165 @@
 [
   {
+    "id": "d2742fa2543e5ceb",
+    "data_publicacao": "2026-12-28",
+    "esfera": "Federal",
+    "uf": "RS",
+    "municipio": null,
+    "orgao_emissor": "ANEEL",
+    "numero_ato": "4.977",
+    "resumo_contexto": "… DE 23 DE DEZEMBRO DE 2026 Processo nº: 48500.037489/2026-16. Interessado: RGE Sul Distribuidora de Energia S.A. - RGE, CNPJ nº 02.016.440/0001-62. Decisão: declarar de utilidade pública, para instituição de servidão administrativa, em favor da interessada, a área de terra necessária à passagem da LD 69 kV Taquari - Duratex, localizada no estado do Rio Grande do Sul. A íntegra deste Despacho (e seu anexo) consta dos autos e estará disponível em legislacao.aneel.gov.br. PAOLA BEMBOM GARCIA …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/despacho-n-4.977-de-23-de-dezembro-de-2026-752693391",
+    "tipo_ato": "Despacho",
+    "tags": [
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [],
+    "areas": [],
+    "score": 5,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "243",
+    "coletado_em": "2026-12-28T17:18:20-03:00"
+  },
+  {
+    "id": "076b81b6ff23a0b2",
+    "data_publicacao": "2026-12-28",
+    "esfera": "Federal",
+    "uf": "PR",
+    "municipio": "Guarapuava",
+    "orgao_emissor": "ANTT",
+    "numero_ato": "2.225",
+    "resumo_contexto": "… com o Art. 6º, X, da Resolução ANTT nº 5.818, de 3 de maio de 2018 e fundamentado no que consta do Processo nº 50505.167999/2026-19, decide: Art. 1º Declarar de utilidade pública, para fins de desapropriação e afetação a fins rodoviários em favor da União, os bens imóveis delimitados pelas poligonais descritas no Anexo desta Decisão, necessários à execução das obras da via marginal na BR-277/PR, do km 344+000 ao km 346+600 no município de Guarapuava/PR conforme informações de …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/decisao-surod-n-2.225-de-16-de-dezembro-de-2026-752687353",
+    "tipo_ato": "Decisão",
+    "tags": [
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Equipamento público",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 7,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "243",
+    "coletado_em": "2026-12-28T17:18:16-03:00"
+  },
+  {
+    "id": "caae0157e804fa45",
+    "data_publicacao": "2026-12-28",
+    "esfera": "Federal",
+    "uf": "PR",
+    "municipio": "Guarapuava",
+    "orgao_emissor": "ANTT",
+    "numero_ato": "2.226",
+    "resumo_contexto": "… com o Art. 6º, X, da Resolução ANTT nº 5.818, de 3 de maio de 2018 e fundamentado no que consta do Processo nº 50505.168036/2026-24, decide: Art. 1º Declarar de utilidade pública, para fins de desapropriação e afetação a fins rodoviários em favor da União, os bens imóveis delimitados pelas poligonais descritas no Anexo desta Decisão, necessários à execução das obras da via marginal na BR-277/PR, do km 343+880 ao km 346+420 no município de Guarapuava/PR conforme informações de …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/decisao-surod-n-2.226-de-16-de-dezembro-de-2026-752683345",
+    "tipo_ato": "Decisão",
+    "tags": [
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Equipamento público",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 7,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "243",
+    "coletado_em": "2026-12-28T17:18:12-03:00"
+  },
+  {
+    "id": "24cf41fab0c7a9b0",
+    "data_publicacao": "2026-12-28",
+    "esfera": "Federal",
+    "uf": "PR",
+    "municipio": "Rio Verde",
+    "orgao_emissor": "ANTT",
+    "numero_ato": "2.199",
+    "resumo_contexto": "… com o Art. 6º, X, da Resolução ANTT nº 5.818, de 3 de maio de 2018 e fundamentado no que consta do Processo nº 50505.200421/2026-73, decide: Art. 1º Declarar de utilidade pública, para fins de desapropriação e afetação a fins rodoviários em favor da União, os bens imóveis delimitados pelas poligonais descritas no Anexo desta Decisão, necessários à execução das obras do ponto de parada e descanso na BR-452/GO, do km 023+000 no município de Rio Verde/PR conforme informações de …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/decisao-surod-n-2.199-de-15-de-dezembro-de-2026-752679891",
+    "tipo_ato": "Decisão",
+    "tags": [
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Equipamento público",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 7,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "243",
+    "coletado_em": "2026-12-28T17:18:22-03:00"
+  },
+  {
+    "id": "b594948eb8229cff",
+    "data_publicacao": "2026-12-28",
+    "esfera": "Federal",
+    "uf": "PR",
+    "municipio": "Vitorino",
+    "orgao_emissor": "ANTT",
+    "numero_ato": "2.203",
+    "resumo_contexto": "… com o Art. 6º, X, da Resolução ANTT nº 5.818, de 3 de maio de 2018 e fundamentado no que consta do Processo nº 50505.164299/2026-64, decide: Art. 1º Declarar de utilidade pública, para fins de desapropriação e afetação a fins rodoviários em favor da União, os bens imóveis delimitados pelas poligonais descritas no Anexo desta Decisão, necessários à execução das obras da via marginal na PR-158, do km 539+500 ao km 542+020 no município de Vitorino/PR conforme informações de …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/decisao-surod-n-2.203-de-15-de-dezembro-de-2026-752681712",
+    "tipo_ato": "Decisão",
+    "tags": [
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Equipamento público",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 7,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "243",
+    "coletado_em": "2026-12-28T17:18:14-03:00"
+  },
+  {
+    "id": "acb2dbf7fc82b2dc",
+    "data_publicacao": "2026-12-28",
+    "esfera": "Federal",
+    "uf": "PR",
+    "municipio": "Vitorino",
+    "orgao_emissor": "ANTT",
+    "numero_ato": "2.205",
+    "resumo_contexto": "… com o Art. 6º, X, da Resolução ANTT nº 5.818, de 03 de maio de 2018 e fundamentado no que consta do Processo nº 50505.164371/2026-53, decide: Art. 1º Declarar de utilidade pública, para fins de desapropriação e afetação a fins rodoviários em favor da União, os bens imóveis delimitados pelas poligonais descritas no Anexo desta Decisão, necessários à execução das obras da via marginal na PR-158, do km 541+600 ao km 542+020 no município de Vitorino/PR conforme informações de …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/decisao-surod-n-2.205-de-15-de-dezembro-de-2026-752666810",
+    "tipo_ato": "Decisão",
+    "tags": [
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Equipamento público",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 7,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "243",
+    "coletado_em": "2026-12-28T17:18:18-03:00"
+  },
+  {
     "id": "61d39728d1f062c1",
     "data_publicacao": "2026-12-24",
     "esfera": "Federal",
