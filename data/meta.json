@@ -1,22 +1,22 @@
 {
   "fontes": {
     "querido_diario": {
-      "executado_em": "2026-12-27T13:24:58-03:00",
-      "periodo": "2026-12-23 a 2026-12-27",
+      "executado_em": "2026-12-28T00:23:24-03:00",
+      "periodo": "2026-12-24 a 2026-12-28",
       "modo": "indexacao",
       "consultas_ok": 5,
       "consultas_total": 5,
-      "diarios_candidatos": 11,
-      "textos_integrais_baixados": 11,
-      "atos_extraidos": 6,
+      "diarios_candidatos": 9,
+      "textos_integrais_baixados": 9,
+      "atos_extraidos": 5,
       "novos": 0,
       "atualizados": 1,
       "erros": [],
       "base_api": "https://queridodiario.ok.org.br/api"
     },
     "dou": {
-      "executado_em": "2026-12-27T13:25:03-03:00",
-      "periodo": "2026-12-25 a 2026-12-27",
+      "executado_em": "2026-12-28T00:23:29-03:00",
+      "periodo": "2026-12-26 a 2026-12-28",
       "modo": "leitura",
       "materias_analisadas": 0,
       "atos_extraidos": 0,
@@ -25,8 +25,8 @@
       "erros": []
     },
     "dioe_pr": {
-      "executado_em": "2026-12-27T13:25:08-03:00",
-      "periodo": "2026-12-23 a 2026-12-27",
+      "executado_em": "2026-12-28T00:23:34-03:00",
+      "periodo": "2026-12-24 a 2026-12-28",
       "consultas_ok": 4,
       "consultas_total": 4,
       "paginas_analisadas": 0,
@@ -36,8 +36,8 @@
       "erros": []
     },
     "google_news_rss": {
-      "executado_em": "2026-12-27T13:26:26-03:00",
-      "periodo": "2026-12-24 a 2026-12-27",
+      "executado_em": "2026-12-28T00:24:53-03:00",
+      "periodo": "2026-12-25 a 2026-12-28",
       "ufs_consultadas": 27,
       "consultas_ok": 27,
       "atos_extraidos": 0,
@@ -46,6 +46,6 @@
       "erros": []
     }
   },
-  "ultima_execucao": "2026-12-27T13:26:26-03:00",
+  "ultima_execucao": "2026-12-28T00:24:53-03:00",
   "total_atos": 435
 }
