@@ -1,5 +1,35 @@
 [
   {
+    "id": "855676ea87cd2460",
+    "data_publicacao": "2026-12-29",
+    "esfera": "Federal",
+    "uf": "MG",
+    "municipio": "Martins Soares",
+    "orgao_emissor": "ANEEL",
+    "numero_ato": "4.936",
+    "resumo_contexto": "… 23 DE DEZEMBRO DE 2026 Processo nº: 48500.906111/2023-10. Interessada: Energisa Minas Rio - Distribuidora de Energia S.A., CNPJ nº 19.527.639/0001-58. Objeto: Declarar de utilidade pública, para instituição de servidão administrativa, em favor da interessada, a faixa de terra de 3 metros de largura e aproximadamente 255 metros de extensão, que perfaz uma superficie de cerca de 781 metros quadrados, necessária à implantação da área de drenagem da Subestação 69/11,4 kV Martins Soares, localizada …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/despacho-n-4.936-de-23-de-dezembro-de-2026-753071973",
+    "tipo_ato": "Despacho",
+    "tags": [
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Drenagem/Hídrico",
+      "Energia"
+    ],
+    "matriculas": [],
+    "areas": [
+      "781 m²"
+    ],
+    "score": 6,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "244",
+    "coletado_em": "2026-12-29T14:32:18-03:00"
+  },
+  {
     "id": "d2742fa2543e5ceb",
     "data_publicacao": "2026-12-28",
     "esfera": "Federal",
@@ -158,6 +188,103 @@
     "url_texto": null,
     "edicao": "243",
     "coletado_em": "2026-12-28T17:18:18-03:00"
+  },
+  {
+    "id": "7fdd922e97f2237c",
+    "data_publicacao": "2026-12-28",
+    "esfera": "Municipal",
+    "uf": "PR",
+    "municipio": "Londrina",
+    "orgao_emissor": "Prefeitura Municipal de Londrina",
+    "numero_ato": "1604",
+    "resumo_contexto": "DECRETO Nº 1604 DE 21 DE DEZEMBRO DE 2026 SÚMULA: Declara de Utilidade Pública áreas de terras para fins de instituição de servidão administrativa, destinadas à implantação do Sistema de Esgoto Sanitário no Distrito de Guaravera, Município de Londrina-PR. O PREFEITO DO MUNICÍPIO DE LONDRINA, ESTADO DO PARANÁ, no exercício de suas atribuições legais, considerando o processo SEI nº 19.005.075132/2026-11 e com fulcro nos artigos 2º, 5º, alíneas \"e\" e \"h\" e 6º do Decreto Lei nº 3365 de 21 de junho …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/4113700/2026-12-28/2312ca64a687ada72c0e01b619cfd3f21eb3f515.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Saneamento"
+    ],
+    "matriculas": [],
+    "areas": [
+      "170,85 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/4113700/2026-12-28/2312ca64a687ada72c0e01b619cfd3f21eb3f515.txt",
+    "edicao": "5950",
+    "coletado_em": "2026-12-29T14:31:52-03:00"
+  },
+  {
+    "id": "4ea96f9d3ab83bea",
+    "data_publicacao": "2026-12-28",
+    "esfera": "Municipal",
+    "uf": "PR",
+    "municipio": "Londrina",
+    "orgao_emissor": "Prefeitura Municipal de Londrina",
+    "numero_ato": "1533",
+    "resumo_contexto": "DECRETO Nº 1533 DE 15 DE DEZEMBRO DE 2026 SÚMULA: Declara de Utilidade Pública áreas de terras para fins de instituição de servidão administrativa, destinadas à ampliação do Sistema de Esgotamento Sanitário no Município de Londrina. O PREFEITO DO MUNICÍPIO DE LONDRINA, ESTADO DO PARANÁ, no exercício de suas atribuições legais, considerando o processo SEI nº 19.005.169874/2026-14 e com fulcro nos artigos 2º, 5º, \"e\" e \"h\" e 6º, do Decreto Lei nº 3365 de 21 de junho de 1941, alterado pela Lei nº …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/4113700/2026-12-28/2312ca64a687ada72c0e01b619cfd3f21eb3f515.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Saneamento"
+    ],
+    "matriculas": [
+      "81.327"
+    ],
+    "areas": [
+      "97,79 m²"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/4113700/2026-12-28/2312ca64a687ada72c0e01b619cfd3f21eb3f515.txt",
+    "edicao": "5950",
+    "coletado_em": "2026-12-29T14:31:52-03:00"
+  },
+  {
+    "id": "841c0bc6bee3c871",
+    "data_publicacao": "2026-12-28",
+    "esfera": "Municipal",
+    "uf": "PR",
+    "municipio": "Londrina",
+    "orgao_emissor": "Prefeitura Municipal de Londrina",
+    "numero_ato": "1545",
+    "resumo_contexto": "DECRETO Nº 1545 DE 16 DE DEZEMBRO DE 2026 SÚMULA: Declara de Utilidade Pública áreas de terras para fins de instituição de servidão administrativa, destinadas à ampliação do Sistema de Esgotamento Sanitário no Município de Londrina. O PREFEITO DO MUNICÍPIO DE LONDRINA, ESTADO DO PARANÁ, no exercício de suas atribuições legais, considerando o processo SEI nº 19.005.170315/2026-49 e com fulcro nos artigos 2º, 5º, alíneas \"e\" e \"h\", 6º e art. 40 do Decreto Lei nº 3365 de 21 de junho de 1941, …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/4113700/2026-12-28/2312ca64a687ada72c0e01b619cfd3f21eb3f515.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Saneamento"
+    ],
+    "matriculas": [
+      "13.928"
+    ],
+    "areas": [
+      "330,14 m²"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/4113700/2026-12-28/2312ca64a687ada72c0e01b619cfd3f21eb3f515.txt",
+    "edicao": "5950",
+    "coletado_em": "2026-12-29T14:31:52-03:00"
   },
   {
     "id": "61d39728d1f062c1",
@@ -457,6 +584,39 @@
     "url_texto": "https://data.queridodiario.ok.org.br/3118601/2026-12-23/1bdb1ba498d73b1834bf4d2142e19cbde957204a.txt",
     "edicao": "6438",
     "coletado_em": "2026-12-25T13:47:20-03:00"
+  },
+  {
+    "id": "8ebd7d1127888a0c",
+    "data_publicacao": "2026-12-23",
+    "esfera": "Municipal",
+    "uf": "CE",
+    "municipio": "Sobral",
+    "orgao_emissor": "Prefeitura Municipal de Sobral",
+    "numero_ato": "3.951",
+    "resumo_contexto": "DECRETO Nº 3.951 DE DEZEMBRO DE 2026 - DECLARA DE UTILIDADE PÚBLICA PARA FINS DE DESAPROPRIAÇÃO O IMÓVEL QUE INDICA E DÁ OUTRAS PROVIDÊNCIAS. O PREFEITO MUNICIPAL DE SOBRAL, no uso de suas atribuições legais conferidas pelo artigo 66, inciso XI da Lei Orgânica do Município de Sobral, bem como pelo artigo 5º, alínea \"i\" do Decreto-Lei nº 3.365, de 21 de junho de 1941, e CONSIDERANDO que a Constituição Federal, em seu Art. 196, estabelece que o acesso à saúde é um direito de todos e que o Estado …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2312908/2026-12-23/d2787c752def08d1f5431f4b4a322e9c24aea840.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Educação",
+      "Saúde"
+    ],
+    "matriculas": [
+      "15575"
+    ],
+    "areas": [
+      "7.832,30 m²"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2312908/2026-12-23/d2787c752def08d1f5431f4b4a322e9c24aea840.txt",
+    "edicao": "2457",
+    "coletado_em": "2026-12-29T14:31:56-03:00"
   },
   {
     "id": "e65cf42a66d2b66f",
