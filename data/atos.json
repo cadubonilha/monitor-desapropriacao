@@ -1,5 +1,30 @@
 [
   {
+    "id": "02700f9951e66c92",
+    "data_publicacao": "2026-12-29",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Joanópolis",
+    "orgao_emissor": "Prefeitura Municipal de Joanópolis",
+    "numero_ato": null,
+    "resumo_contexto": "… das ruas e proporcionando uma educação que as integre na sociedade, conforme apresentado no plano de trabalho de natureza continuada, que tenham sido declaradas de utilidade pública, e, que sejam de atendimento direto ao público, de forma gratuita, nas áreas de assistência social, saúde, educação ou cultura. VALOR TOTAL: R$ 399.999,96. DATA DE ASSINATURA: 29 de dezembro de 2026. 3 Expediente Imprensa Oficial do Município de Joanópolis Matriculado no CRCPJ da Comarca de Piracaia sob nº …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3525508/2026-12-29/c4d72a6d69b6cdc5b297c6df5185f41ce8f49ee3.pdf",
+    "tipo_ato": "Não identificado",
+    "tags": [
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [],
+    "areas": [],
+    "score": 4,
+    "confianca": "baixa",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3525508/2026-12-29/c4d72a6d69b6cdc5b297c6df5185f41ce8f49ee3.txt",
+    "edicao": "708",
+    "coletado_em": "2026-12-30T00:46:29-03:00"
+  },
+  {
     "id": "855676ea87cd2460",
     "data_publicacao": "2026-12-29",
     "esfera": "Federal",
@@ -28,6 +53,38 @@
     "url_texto": null,
     "edicao": "244",
     "coletado_em": "2026-12-29T14:32:18-03:00"
+  },
+  {
+    "id": "ab7d49e4fc03822f",
+    "data_publicacao": "2026-12-29",
+    "esfera": "Municipal",
+    "uf": "SP",
+    "municipio": "Joanópolis",
+    "orgao_emissor": "Prefeitura Municipal de Joanópolis",
+    "numero_ato": "3.430",
+    "resumo_contexto": "DECRETO N° 3.430 29 DE DEZEMBRO DE 2026 “Declara de utilidade pública, para fins de desapropriação ou instituição de servidão administrativa, de imóvel que específica, para continuidade de obra pública do Anel Viário.” CRISTIANO BENEDITO, Prefeito da Estância Turística de Joanópolis, Estado de São Paulo, no uso de suas atribuições legais que lhe confere a Lei Orgânica do Município de Joanópolis, combinado com os artigos 2º, 5º, inciso “i”, 6º e 40, todos do Decreto-lei Federal nº 3.365, de 21 …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/3525508/2026-12-29/c4d72a6d69b6cdc5b297c6df5185f41ce8f49ee3.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "servidao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Lazer/Ambiental",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [
+      "21.543"
+    ],
+    "areas": [],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/3525508/2026-12-29/c4d72a6d69b6cdc5b297c6df5185f41ce8f49ee3.txt",
+    "edicao": "708",
+    "coletado_em": "2026-12-30T00:46:29-03:00"
   },
   {
     "id": "d2742fa2543e5ceb",
