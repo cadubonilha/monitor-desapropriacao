@@ -1,5 +1,32 @@
 [
   {
+    "id": "3f61bc8b92a80c76",
+    "data_publicacao": "2026-12-30",
+    "esfera": "Federal",
+    "uf": "RS",
+    "municipio": "Osório",
+    "orgao_emissor": "ANTT",
+    "numero_ato": "2.240",
+    "resumo_contexto": "… com o Art. 6º, X, da Resolução ANTT nº 5.818, de 03 de maio de 2018 e fundamentado no que consta do Processo nº 50500.062736/2021-41 decide: Art. 1º Declarar de utilidade pública, para fins de desapropriação e afetação a fins rodoviários em favor da União, os bens imóveis delimitados pelas poligonais descritas no Anexo desta Decisão, necessários à execução das obras de implantação de passarela com ponto de ônibus na BR-101/RS, do km 85+500(PER)/85+580(SNV) ao km …",
+    "url_fonte": "https://www.in.gov.br/web/dou/-/decisao-surod-n-2.240-de-22-de-dezembro-de-2026-753306153",
+    "tipo_ato": "Decisão",
+    "tags": [
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Equipamento público",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [],
+    "score": 7,
+    "confianca": "media",
+    "fonte": "dou",
+    "url_texto": null,
+    "edicao": "245",
+    "coletado_em": "2026-12-30T14:13:55-03:00"
+  },
+  {
     "id": "02700f9951e66c92",
     "data_publicacao": "2026-12-29",
     "esfera": "Municipal",
@@ -53,6 +80,75 @@
     "url_texto": null,
     "edicao": "244",
     "coletado_em": "2026-12-29T14:32:18-03:00"
+  },
+  {
+    "id": "e27321570bbe7628",
+    "data_publicacao": "2026-12-29",
+    "esfera": "Municipal",
+    "uf": "BA",
+    "municipio": "Mucuri",
+    "orgao_emissor": "Prefeitura Municipal de Mucuri",
+    "numero_ato": "2952/2026",
+    "resumo_contexto": "DECRETO Nº.: 2952/2026, DE 22 DE DEZEMBRO DE 2026. “DECLARA DE INTERESSE SOCIAL, IMÓVEL A QUE SE DESTINA, PARA FINS DE DESAPROPRIAÇÃO, COM PERMUTA E TORNA NOS TERMOS DO DECRETO-LEI Nº 4132 DE 10 DE OUTUBRO DE 1962.” O PREFEITO MUNICIPAL DE MUCURI, ESTADO DA BAHIA, no uso de suas atribuições legais, e nos termos do disposto nos artigos 13, I, b; 15 e 26, I, “e” e “h” e 70, IV, todos, da Lei Orgânica Municipal – LOM, e Art. 2º inciso VIII do decreto Lei Nº 4132 de 10 de Outubro de 1962 e …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2922003/2026-12-29/aed72a5277dd70a49a51c4f9b7137d1b7857289c.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "interesse_social"
+    ],
+    "finalidades": [
+      "Equipamento público",
+      "Lazer/Ambiental",
+      "Saneamento"
+    ],
+    "matriculas": [],
+    "areas": [
+      "216.265,75 m²",
+      "6266 ha",
+      "24.746,59 m²",
+      "2,4747 ha"
+    ],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2922003/2026-12-29/aed72a5277dd70a49a51c4f9b7137d1b7857289c.txt",
+    "edicao": "4.581",
+    "coletado_em": "2026-12-30T14:13:29-03:00"
+  },
+  {
+    "id": "30a4da27a6f6dd41",
+    "data_publicacao": "2026-12-29",
+    "esfera": "Municipal",
+    "uf": "BA",
+    "municipio": "Caetité",
+    "orgao_emissor": "Prefeitura Municipal de Caetité",
+    "numero_ato": "335",
+    "resumo_contexto": "DECRETO Nº 335, DE 29 DE DEZEMBRO DE 2026. DECLARA DE UTILIDADE PÚBLICA, PARA FINS DE DESAPROPRIAÇÃO, A ÁREA DE TERRA QUE INDICA E DÁ OUTRAS PROVIDÊNCIAS. O PREFEITO MUNICIPAL DE CAETITÉ, no uso das atribuições legais e constitucionais, com fundamento no artigo 5º, inciso XXIV, da Constituição Federal, nos artigos 2º, 5º, alíneas \"e\", \"h\" e \"m\", 6º e 15 do Decreto-Lei nº 3.365, de 21 de junho de 1941, bem como no artigo 20, incisos XVIII e XXIV, e artigo 164, incisos V e IX, da Lei Orgânica do …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2905206/2026-12-29/132254f95fe4b68560de28f2c87580fa3b7f97d3.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "revogacao",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Drenagem/Hídrico",
+      "Educação",
+      "Energia",
+      "Equipamento público",
+      "Lazer/Ambiental",
+      "Saneamento"
+    ],
+    "matriculas": [],
+    "areas": [
+      "2.500,00 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2905206/2026-12-29/132254f95fe4b68560de28f2c87580fa3b7f97d3.txt",
+    "edicao": "4.101",
+    "coletado_em": "2026-12-30T14:13:27-03:00"
   },
   {
     "id": "ab7d49e4fc03822f",
