@@ -115,6 +115,37 @@
     "coletado_em": "2026-12-30T14:13:29-03:00"
   },
   {
+    "id": "30ecc4d671247a70",
+    "data_publicacao": "2026-12-29",
+    "esfera": "Municipal",
+    "uf": "RS",
+    "municipio": "Vera Cruz",
+    "orgao_emissor": "Prefeitura Municipal de Vera Cruz",
+    "numero_ato": "8.096",
+    "resumo_contexto": "DECRETO Nº 8.096, DE 29 DE DEZEMBRO DE 2026. Declara de Utilidade Pública e de Interesse Social para fins de desapropriação de áreas de terras de propriedade de CLAUDERIO WILLY SEHNEM e MARILENE SEHNEM, e dá outras providências. GILSON ADRIANO BECKER, Prefeito do Município de Vera Cruz, Estado do Rio Grande do Sul, no uso das atribuições que lhe conferem os incisos IV e VII do artigo 47, combinado com o inciso IV do artigo 6º da Lei Orgânica, e o artigo 5º, inciso XXIV da Constituição da …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/4322707/2026-12-29/f22c2b2f347655b0e7a4afd300df1f20bc056fa7.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "interesse_social",
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Lazer/Ambiental",
+      "Viário/Rodovia"
+    ],
+    "matriculas": [],
+    "areas": [
+      "398,40 m²"
+    ],
+    "score": 10,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/4322707/2026-12-29/f22c2b2f347655b0e7a4afd300df1f20bc056fa7.txt",
+    "edicao": "2120",
+    "coletado_em": "2026-12-31T14:23:50-03:00"
+  },
+  {
     "id": "30a4da27a6f6dd41",
     "data_publicacao": "2026-12-29",
     "esfera": "Municipal",
