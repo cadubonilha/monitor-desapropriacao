@@ -1,7 +1,7 @@
 {
   "fontes": {
     "querido_diario": {
-      "executado_em": "2027-01-01T01:05:52-03:00",
+      "executado_em": "2027-01-01T14:37:28-03:00",
       "periodo": "2026-12-28 a 2027-01-01",
       "modo": "indexacao",
       "consultas_ok": 5,
@@ -9,23 +9,27 @@
       "diarios_candidatos": 13,
       "textos_integrais_baixados": 13,
       "atos_extraidos": 11,
-      "novos": 2,
+      "novos": 0,
       "atualizados": 1,
       "erros": [],
       "base_api": "https://api.queridodiario.org.br"
     },
     "dou": {
-      "executado_em": "2027-01-01T01:06:04-03:00",
+      "executado_em": "2027-01-01T14:41:40-03:00",
       "periodo": "2026-12-30 a 2027-01-01",
       "modo": "leitura",
-      "materias_analisadas": 2,
-      "atos_extraidos": 1,
+      "materias_analisadas": 0,
+      "atos_extraidos": 0,
       "novos": 0,
       "atualizados": 0,
-      "erros": []
+      "erros": [
+        "leitura 2026-12-30 do1: 502 Server Error: Bad Gateway for url: https://www.in.gov.br/leiturajornal?data=30-12-2026&secao=do1",
+        "leitura 2026-12-31 do1: 502 Server Error: Bad Gateway for url: https://www.in.gov.br/leiturajornal?data=31-12-2026&secao=do1",
+        "leitura 2027-01-01 do1: 502 Server Error: Bad Gateway for url: https://www.in.gov.br/leiturajornal?data=01-01-2027&secao=do1"
+      ]
     },
     "dioe_pr": {
-      "executado_em": "2027-01-01T01:06:10-03:00",
+      "executado_em": "2027-01-01T14:41:45-03:00",
       "periodo": "2026-12-28 a 2027-01-01",
       "consultas_ok": 4,
       "consultas_total": 4,
@@ -36,7 +40,7 @@
       "erros": []
     },
     "google_news_rss": {
-      "executado_em": "2027-01-01T01:07:28-03:00",
+      "executado_em": "2027-01-01T14:43:04-03:00",
       "periodo": "2026-12-29 a 2027-01-01",
       "ufs_consultadas": 27,
       "consultas_ok": 27,
@@ -46,6 +50,6 @@
       "erros": []
     }
   },
-  "ultima_execucao": "2027-01-01T01:07:28-03:00",
+  "ultima_execucao": "2027-01-01T14:43:04-03:00",
   "total_atos": 454
 }
