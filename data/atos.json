@@ -1,5 +1,32 @@
 [
   {
+    "id": "f4f3ed68ca4fbed9",
+    "data_publicacao": "2026-12-31",
+    "esfera": "Municipal",
+    "uf": "CE",
+    "municipio": "Sobral",
+    "orgao_emissor": "Prefeitura Municipal de Sobral",
+    "numero_ato": "3.953",
+    "resumo_contexto": "… descritivos elaborados pela Assessoria Especial de Engenharia do Gabinete do Prefeito, constantes do Processo PROADI nº P489523/2026; DECRETA: Art. 1º Ficam declaradas de utilidade pública, para fins de desapropriação, nos termos do Decreto-Lei nº 3.365, de 21 de junho de 1941, as áreas de propriedade particular, ou de quem de direito, compreendidas nas poligonais descritas nos artigos 2º e 3º deste Decreto, destinadas à abertura de vias públicas. Parágrafo único. As porções das poligonais …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2312908/2026-12-31/1a13d3ac1ce6f3d0ff1511873a7dd27aa683042d.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "utilidade_publica"
+    ],
+    "finalidades": [],
+    "matriculas": [],
+    "areas": [
+      "16.207,37 m²"
+    ],
+    "score": 11,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2312908/2026-12-31/1a13d3ac1ce6f3d0ff1511873a7dd27aa683042d.txt",
+    "edicao": "2462",
+    "coletado_em": "2027-01-01T01:05:49-03:00"
+  },
+  {
     "id": "3f61bc8b92a80c76",
     "data_publicacao": "2026-12-30",
     "esfera": "Federal",
@@ -212,6 +239,38 @@
     "url_texto": "https://data.queridodiario.ok.org.br/3525508/2026-12-29/c4d72a6d69b6cdc5b297c6df5185f41ce8f49ee3.txt",
     "edicao": "708",
     "coletado_em": "2026-12-30T00:46:29-03:00"
+  },
+  {
+    "id": "e1e80c48a7ce99a9",
+    "data_publicacao": "2026-12-29",
+    "esfera": "Municipal",
+    "uf": "CE",
+    "municipio": "Sobral",
+    "orgao_emissor": "Prefeitura Municipal de Sobral",
+    "numero_ato": "3.951",
+    "resumo_contexto": "DECRETO Nº 3.951 DE 23 DEZEMBRO DE 2026 - DECLARA DE UTILIDADE PÚBLICA PARA FINS DE DESAPROPRIAÇÃO O IMÓVEL QUE INDICA E DÁ OUTRAS PROVIDÊNCIAS. O PREFEITO MUNICIPAL DE SOBRAL, no uso de suas atribuições legais conferidas pelo artigo 66, inciso XI da Lei Orgânica do Município de Sobral, bem como pelo artigo 5º, alínea \"i\" do Decreto-Lei nº 3.365, de 21 de junho de 1941, e CONSIDERANDO que a Constituição Federal, em seu Art. 196, estabelece que o acesso à saúde é um direito de todos e que o …",
+    "url_fonte": "https://data.queridodiario.ok.org.br/2312908/2026-12-29/f0181614eba6160b091ced478929d5e27504f3e4.pdf",
+    "tipo_ato": "Decreto",
+    "tags": [
+      "coordenadas",
+      "matricula",
+      "utilidade_publica"
+    ],
+    "finalidades": [
+      "Saúde"
+    ],
+    "matriculas": [
+      "15575"
+    ],
+    "areas": [
+      "7.832,30 m²"
+    ],
+    "score": 12,
+    "confianca": "alta",
+    "fonte": "querido_diario",
+    "url_texto": "https://data.queridodiario.ok.org.br/2312908/2026-12-29/f0181614eba6160b091ced478929d5e27504f3e4.txt",
+    "edicao": "2460",
+    "coletado_em": "2027-01-01T01:05:50-03:00"
   },
   {
     "id": "d2742fa2543e5ceb",
